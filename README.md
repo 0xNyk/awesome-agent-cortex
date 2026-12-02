@@ -361,6 +361,7 @@ Configuration files and workflow examples for AI coding tools.
 Hands-on resources for designing, testing, and shipping high-quality agent skills.
 
 - [Agent Skills Specification](https://github.com/agentskills/agentskills) - Open format and reference documentation for portable agent skill packages.
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT Claude Code plugin for technical SEO audits, structured data and evidence-based AI search visibility checks.
 - [Anthropic: The Complete Guide to Building Skills for Claude (PDF)](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf) - Canonical end-to-end guide covering structure, triggering, testing, and distribution.
 - [anthropics/skills](https://github.com/anthropics/skills) - Official production-ready skill examples and reference implementations.
 - [Claude Skill Engineering Playbook (this repo)](guides/claude-skill-engineering-playbook.md) - Distilled patterns, anti-patterns, templates, and troubleshooting from the Anthropic guide.
