@@ -360,6 +360,7 @@ Configuration files and workflow examples for AI coding tools.
 
 Hands-on resources for designing, testing, and shipping high-quality agent skills.
 
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Free MIT suite of 13 agent skills for Claude Code, Cursor, Codex and Pi that plans work before code and requires a real check with evidence before work is claimed done.
 - [Agent Skills Specification](https://github.com/agentskills/agentskills) - Open format and reference documentation for portable agent skill packages.
 - [Anthropic: The Complete Guide to Building Skills for Claude (PDF)](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf) - Canonical end-to-end guide covering structure, triggering, testing, and distribution.
 - [anthropics/skills](https://github.com/anthropics/skills) - Official production-ready skill examples and reference implementations.
