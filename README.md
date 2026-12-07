@@ -176,6 +176,7 @@ Terminal-based agent interfaces and developer tools.
 
 Execution sandboxes and runtime platforms for safely running agent actions and generated code.
 
+- [Buddy](https://buddy.works) - Sandbox VMs for AI coding agents with hosting, git repositories, and CI/CD workflows, accessible via REST API, MCP server, and CLI.
 - [CUA](https://github.com/trycua/cua) - Open-source infrastructure for computer-use agents with sandboxes, SDKs, and benchmarks.
 - [Daytona](https://github.com/daytonaio/daytona) - Secure and elastic runtime infrastructure for AI-generated code execution.
 - [Duya](https://github.com/lava-chen/duya) - Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors and an open Harness SDK.
