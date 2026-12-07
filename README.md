@@ -343,6 +343,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable safety and policy guardrails to LLM systems.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first AI code, slopsquatting, BiDi Unicode, OpenAPI contract, IaC, copyleft SBOM, and MCP config security gate CLI, 10-tool stdio MCP server, GitHub Action, and IDE extension.
 
 ## Agent Configs and Dotfiles
 
