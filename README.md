@@ -394,6 +394,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [Qdrant](https://github.com/qdrant/qdrant) - High-performance vector search engine for agent memory.
 - [ReMe](https://github.com/agentscope-ai/ReMe) - Local-first agent memory layer with editable Markdown storage and hybrid retrieval.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for semantic search and workflows.
+- [ValorBrain](https://valorbrain.com.br/?utm_source=awesome-agent-cortex&utm_medium=diretorio&utm_campaign=autoridade) - Hosted shared memory for teams of people and agents, with dated facts, decisions and handoffs, exposed to agents over a remote MCP endpoint.
 - [Weaviate](https://github.com/weaviate/weaviate) - Vector database with built-in modules for AI workloads.
 - [Zep](https://github.com/getzep/zep) - Memory infrastructure and retrieval stack for AI assistants and agents.
 
