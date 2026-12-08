@@ -212,7 +212,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [MCP Spec](https://modelcontextprotocol.io/specification) - Official Model Context Protocol specification.
 - [MCP Specification Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) - Canonical specification and documentation repository.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers.
-- [OpenAny](https://github.com/openanysi/openany-mcp) - The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions. Hosted MCP server at https://mcp.openany.si/ (no key needed to connect). (https://openany.si)
+- [OpenAny](https://github.com/siopenany/openany-mcp) - The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions. Hosted MCP server at https://mcp.openany.si/ (no key needed to connect). (https://openany.si)
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
