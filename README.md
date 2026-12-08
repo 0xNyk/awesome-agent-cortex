@@ -511,6 +511,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway with observability, caching, and fallback routing.
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs a coding agent's declared checks itself and gates its finish.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for traces, logs, and metrics.
+- [Speakeasy Agent Control Plane](https://www.speakeasy.com/product/ai-control-plane) - Centralizes agent and MCP access, enforces role-scoped policy, and records tool calls and access events.
 - [TruLens](https://github.com/truera/trulens) - Open-source framework for evaluating and tracking LLM and agent experiments.
 - [Weave](https://github.com/wandb/weave) - Toolkit for tracking and evaluating LLM applications from W&B.
 
