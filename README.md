@@ -216,6 +216,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
+- [Scavenger Security Labs](https://api.leanupjs.org) - Hosted remote MCP server (`https://api.leanupjs.org/mcp`) offering 5 pay-per-call Base USDC x402 security audit tools (`solana_rug_check`, `evm_token_check`, `evm_hook_check`, `wallet_risk_check`, `url_safety_check`).
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
 
 ## Prompt Engineering
