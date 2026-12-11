@@ -497,6 +497,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 Debugging, tracing, evaluation, and testing tools for AI agents.
 
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Monitoring, cost tracking, and benchmarking for agent workflows.
+- [AskedNotTrained](https://github.com/radelqui/asked-not-trained) - Code gate for AI agents: a judge model compares the agent's task card with the owner's literal request and answers ON-SPEC, OFF-SPEC or UNCLEAR with the failing line, and a client hook blocks writes until the card is on-spec.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
