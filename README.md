@@ -153,6 +153,7 @@ Hermes Agent runtime, deployment rails, and operator resources.
 - [Hermes Stack Maturity Ladder (this repo)](guides/hermes-stack-maturity-ladder.md) - L1-L3 readiness model with upgrade paths and operational checklist.
 - [Hermes Stack Quickstart Recipes (this repo)](guides/hermes-stack-quickstart-recipes.md) - Copy/paste recipes for local dev, hosted production, secure mode, and CI operations.
 - [hermes-fly](https://github.com/alexfazio/hermes-fly) - Fly.io deployment and operations CLI for Hermes Agent with deploy, logs, doctor, and teardown workflows.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Self-hosted control plane that runs Hermes and OpenClaw agents on your own Kubernetes cluster, with per-agent model keys, cost attribution, and an audit log of every conversation and tool call.
 
 ## CLI and TUI Tools
 
@@ -566,3 +567,4 @@ Solana: `2k1oq9U99mwy4gm8P2hXPJoZusoXQCpFs35EEf5Ve73y`
 Built and maintained by [Nyk](https://nyk.dev). Follow [@nykdotdev](https://x.com/nykdotdev). For agent infrastructure, trading systems, and Solana product work, visit [Builderz](https://builderz.dev).
 
 Released under [CC0 1.0 Universal](LICENSE).
+
