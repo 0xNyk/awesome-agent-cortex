@@ -402,6 +402,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 Tools and SDKs for building AI agents on Solana.
 
 - [Anchor](https://github.com/solana-foundation/anchor) - Core Solana framework for building and integrating smart contracts and clients.
+- [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Read-only Solana token risk MCP server for agents: price, market cap, liquidity, mint and freeze authority, holder concentration and a RugCheck score, with no API key or wallet.
 - [Awesome Solana AI](https://github.com/solana-foundation/awesome-solana-ai) - Solana Foundation's curated list of AI-Solana projects.
 - [GOAT SDK](https://github.com/goat-sdk/goat) - Open-source toolkit connecting AI agents to 200+ on-chain tools across Solana and EVM chains.
 - [Helius SDK](https://github.com/helius-labs/helius-sdk) - TypeScript SDK for Solana RPC, webhooks, and DAS API.
