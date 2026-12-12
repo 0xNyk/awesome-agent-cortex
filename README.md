@@ -507,6 +507,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and benchmark registry for evaluating LLM systems.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based observability for LLM applications.
 - [Opik](https://github.com/comet-ml/opik) - Open-source platform for LLM and agent tracing, evaluation, and monitoring.
+- [Paired Eval Ledger](https://github.com/vova12345678910/paired-eval-ledger) - Checks that two scored JSONL runs cover the same agent tasks before testing for a drop in mean score.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability platform from Arize.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway with observability, caching, and fallback routing.
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs a coding agent's declared checks itself and gates its finish.
