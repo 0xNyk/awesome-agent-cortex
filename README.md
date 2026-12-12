@@ -479,6 +479,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 
 - [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, for trading and research agents.
 - [BitQuant](https://github.com/OpenGradient/BitQuant) - Multi-agent quantitative analysis framework.
+- [DexTrading](https://dextrading.com/mcp) - Remote read-only MCP server that ranks on-chain traders by realised profit and returns wallet report cards and smart-money buys for trading agents.
 - [DriftPy](https://github.com/drift-labs/driftpy) - Python SDK for building Solana-based perp and risk management agents.
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial LLM framework.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Deep reinforcement learning library for quantitative finance.
