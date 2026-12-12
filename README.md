@@ -477,6 +477,7 @@ AI agents for decentralized finance operations and strategy.
 
 Quantitative finance frameworks and AI-driven trading systems.
 
+- [AllRatesToday MCP](https://github.com/AllRates-Today/mcp-server) - MCP server with live exchange rates, rate history and official central-bank and tax-authority rate tables, for finance and accounting agents.
 - [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, for trading and research agents.
 - [BitQuant](https://github.com/OpenGradient/BitQuant) - Multi-agent quantitative analysis framework.
 - [DriftPy](https://github.com/drift-labs/driftpy) - Python SDK for building Solana-based perp and risk management agents.
