@@ -92,6 +92,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - SDK for integrating LLMs into apps with plugin architecture.
 - [Smolagents](https://github.com/huggingface/smolagents) - Lightweight agent framework from Hugging Face.
 - [Swarm](https://github.com/openai/swarm) - Educational framework for multi-agent handoffs and routines.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where agents work from shared data tables, files and knowledge, run durable Temporal workflows, and propose changes that people approve.
 
 ## Coding Agents
 
