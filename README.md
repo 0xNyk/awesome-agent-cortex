@@ -343,6 +343,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable safety and policy guardrails to LLM systems.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [Webin LLM Guardrail Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) - Deterministic sub-2ms edge firewall and live playground detecting prompt injection, invisible Unicode Tag (U+E0000) backdoors, secrets, PII, SSRF URLs, and destructive SQL queries.
 
 ## Agent Configs and Dotfiles
 
