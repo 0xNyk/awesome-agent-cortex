@@ -343,6 +343,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable safety and policy guardrails to LLM systems.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [Shabash Skill Scanner](https://shaba.sh/skill-scanner) - Browser page that checks a Claude Code SKILL.md or plugin folder for commands that run on load, text GitHub hides, internet calls, paths to key files such as ~/.aws/credentials and npx with no version, without uploading it.
 
 ## Agent Configs and Dotfiles
 
