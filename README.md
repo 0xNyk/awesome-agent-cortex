@@ -202,6 +202,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Context7 MCP](https://github.com/upstash/context7) - MCP server that retrieves current, version-specific library documentation.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients quickly.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official MCP server for GitHub workflows and repository actions.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Streamable HTTP remote MCP server and five SKILL.md agent skills providing eight-language medical guide search, two-level medical knowledge graph retrieval, and 37 stateless clinical calculators.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing skills, tools, and context for AI agents, with review workflows, role-based access, and a remote MCP server.
 - [MCP Agent](https://github.com/lastmile-ai/mcp-agent) - Framework patterns for building agents on top of MCP.
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - Cross-language curriculum and practical examples for learning MCP.
