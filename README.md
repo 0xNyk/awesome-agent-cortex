@@ -217,6 +217,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key hosted Streamable HTTP (`https://mcpmails.com/mcp/physical`, 19 tools) and stdio MCP server with MIT Agent Skill for sending real physical USPS postcards ($1.99), First-Class letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
 
 ## Prompt Engineering
 
