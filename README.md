@@ -375,6 +375,7 @@ Hands-on resources for designing, testing, and shipping high-quality agent skill
 
 Agent memory architectures, knowledge graphs, and second-brain integrations.
 
+- [Augmem](https://github.com/augmentation-ai/augmem) - Local Rust MCP memory server that saves project decisions and retrieves them across sequential sessions without a model API call on the lexical search path.
 - [Brain4Agent](https://github.com/SparkofSpike/Brain4Agent) - Local agent memory in one SQLite file, retrieved with BM25 over character bigrams so CJK works without a segmentation model. The retrieval path makes no model calls, and search reports which query terms the corpus never contained instead of returning a confidence score.
 - [Cognee](https://github.com/topoteretes/cognee) - Memory management layer for LLM apps using knowledge graphs.
 - [FalkorDB](https://github.com/FalkorDB/FalkorDB) - Ultra-fast graph database for AI agent knowledge.
