@@ -496,6 +496,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 
 Debugging, tracing, evaluation, and testing tools for AI agents.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent actually did, from recorded OpenTelemetry traces, with no LLM judge.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Monitoring, cost tracking, and benchmarking for agent workflows.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
