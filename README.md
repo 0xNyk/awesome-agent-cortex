@@ -451,6 +451,7 @@ Payment protocols and infrastructure for autonomous agent transactions.
 - [lobster.cash](https://www.lobster.cash) - Agent payment solution on Solana with Visa Intelligent Commerce integration by Crossmint.
 - [PACT](https://github.com/Balanov/pact) - Verifiable trail format for agent-initiated payments: quote, consent, commit, receipt, chained by digests so the trail can be verified offline.
 - [Request Network](https://request.network) - Crypto-native invoicing and payment request rails for agent billing workflows.
+- [Sipiteno agent pre-checks](https://sipiteno.com) - Remote MCP server and HTTP endpoints for pay-per-call EU VAT, IBAN, OFAC and Greek myDATA pre-checks over x402 and MPP, with a free preview on each.
 - [Solana Pay](https://github.com/solana-foundation/solana-pay) - Open payments standard for Solana-based checkout and transfer flows.
 - [Superfluid](https://superfluid.org) - Streaming payment primitives for machine-to-machine and agent subscriptions.
 - [x402 Foundation](https://www.x402.org) - Open protocol foundation governing the x402 payment standard.
