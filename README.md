@@ -447,6 +447,7 @@ Payment protocols and infrastructure for autonomous agent transactions.
 
 - [Awesome Agentic Commerce](https://github.com/Merit-Systems/awesome-agentic-commerce) - Curated directory of agent payments and commerce protocols, including x402.
 - [Coinbase Agentic Wallets](https://www.coinbase.com/developer-platform/discover/launches/agentic-wallets) - Wallet infrastructure for AI agents with programmable spending limits.
+- [FDE Lessons API](https://api.ignatiustheyoungerai.com) - Pay-per-query engineering rules and AI product pricing data over Stripe MPP, with free preview endpoints and an MCP server.
 - [Google A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402) - Cryptocurrency payments for the Agent-to-Agent protocol via x402.
 - [lobster.cash](https://www.lobster.cash) - Agent payment solution on Solana with Visa Intelligent Commerce integration by Crossmint.
 - [PACT](https://github.com/Balanov/pact) - Verifiable trail format for agent-initiated payments: quote, consent, commit, receipt, chained by digests so the trail can be verified offline.
