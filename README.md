@@ -160,6 +160,7 @@ Terminal-based agent interfaces and developer tools.
 
 - [aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI with chat, shell assistant, RAG, and agent features.
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) - Agentic CLI that operates directly in the terminal.
+- [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) - AST-based semantic code search CLI for coding agents, with tree-sitter chunking, incremental re-indexing, local or cloud embeddings, and a skill and MCP server for Claude Code, Codex, and Cursor.
 - [Codex CLI](https://github.com/openai/codex) - Open-source coding agent from OpenAI.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's command-line interface for Gemini models.
 - [Glow](https://github.com/charmbracelet/glow) - Terminal Markdown renderer useful for agent output.
