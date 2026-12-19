@@ -201,6 +201,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Agent Client Protocol](https://github.com/zed-industries/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Linux Foundation protocol for communication between independent agent applications.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated list of MCP server implementations.
+- [BlenderAPI](https://blenderapi.com/mcp) - Remote Streamable HTTP MCP server for rendering Blender files with Cycles on NVIDIA GPUs, with free preflight and quote tools, a hard per-render spend cap, and SHA-256 verified outputs.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Official Chrome DevTools MCP server for coding and browser automation agents.
 - [Context7 MCP](https://github.com/upstash/context7) - MCP server that retrieves current, version-specific library documentation.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients quickly.
