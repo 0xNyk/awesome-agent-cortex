@@ -495,6 +495,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 - [Qlib](https://github.com/microsoft/qlib) - AI-oriented quantitative investment platform from Microsoft.
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent LLM framework simulating a trading firm.
 - [VectorBT](https://github.com/polakowo/vectorbt) - Fast backtesting and analysis library for trading strategies.
+- [Viper402](https://github.com/viper402dev/viper402) - Pre-trade safety gate for Solana and Base trading agents with token preflight verdicts, holder-risk checks, pre-sign transaction simulation, and a safe-swap builder that refuses blocked tokens, paid per call in USDC over x402, with an MCP server and SDK.
 - [Zipline](https://github.com/stefan-jansen/zipline-reloaded) - Pythonic algorithmic trading library for backtesting.
 
 ## Agent Observability and Testing
