@@ -75,6 +75,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Tool-using autonomous agent platform with memory, skills, delegation, and MCP support.
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory, a web UI, and chat channels.
 - [Julep](https://github.com/julep-ai/julep) - Stateful agent platform with built-in persistence and task workflows.
+- [kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of AI bots in one Rust binary with SQLite, with @mention handoffs, scheduled and webhook routines, and approval before risky steps.
 - [LangChain](https://github.com/langchain-ai/langchain) - Composable framework for building LLM-powered applications.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Library for building stateful multi-agent workflows as graphs.
 - [Letta](https://github.com/letta-ai/letta) - Stateful agents with long-term memory (formerly MemGPT).
@@ -130,6 +131,7 @@ AI agents that write, review, and debug code.
 
 Agents with voice, vision, and multimodal capabilities.
 
+- [Chert](https://chert.dev/facetime) - Connects native FaceTime calls to voice or video agents running in a developer-controlled LiveKit room.
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-python) - Text-to-speech and voice cloning API for agent voice interfaces.
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building real-time multimodal AI agents.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Framework for building voice and multimodal conversational agents.
@@ -152,6 +154,7 @@ Hermes Agent runtime, deployment rails, and operator resources.
 - [Hermes Stack Maturity Ladder (this repo)](guides/hermes-stack-maturity-ladder.md) - L1-L3 readiness model with upgrade paths and operational checklist.
 - [Hermes Stack Quickstart Recipes (this repo)](guides/hermes-stack-quickstart-recipes.md) - Copy/paste recipes for local dev, hosted production, secure mode, and CI operations.
 - [hermes-fly](https://github.com/alexfazio/hermes-fly) - Fly.io deployment and operations CLI for Hermes Agent with deploy, logs, doctor, and teardown workflows.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Self-hosted control plane that runs Hermes and OpenClaw agents on your own Kubernetes cluster, with per-agent model keys, cost attribution, and an audit log of every conversation and tool call.
 
 ## CLI and TUI Tools
 
@@ -159,6 +162,7 @@ Terminal-based agent interfaces and developer tools.
 
 - [aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI with chat, shell assistant, RAG, and agent features.
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) - Agentic CLI that operates directly in the terminal.
+- [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) - AST-based semantic code search CLI for coding agents, with tree-sitter chunking, incremental re-indexing, local or cloud embeddings, and a skill and MCP server for Claude Code, Codex, and Cursor.
 - [Codex CLI](https://github.com/openai/codex) - Open-source coding agent from OpenAI.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's command-line interface for Gemini models.
 - [Glow](https://github.com/charmbracelet/glow) - Terminal Markdown renderer useful for agent output.
@@ -177,6 +181,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 
 - [CUA](https://github.com/trycua/cua) - Open-source infrastructure for computer-use agents with sandboxes, SDKs, and benchmarks.
 - [Daytona](https://github.com/daytonaio/daytona) - Secure and elastic runtime infrastructure for AI-generated code execution.
+- [Duya](https://github.com/lava-chen/duya) - Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors and an open Harness SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source secure cloud sandbox environment for AI agents.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVM technology for isolated agent execution.
 - [gVisor](https://github.com/google/gvisor) - Application kernel for containers that adds a strong isolation boundary.
@@ -331,6 +336,7 @@ Obsidian-specific architecture patterns and APIs for using vaults as agent memor
 
 Safety, red-teaming, and robustness tools for hardening agent behavior.
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic, fully local static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanning and red-teaming toolkit for security testing.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validation and safety guardrails framework for LLM outputs.
@@ -365,6 +371,7 @@ Hands-on resources for designing, testing, and shipping high-quality agent skill
 - [anthropics/skills](https://github.com/anthropics/skills) - Official production-ready skill examples and reference implementations.
 - [Claude Skill Engineering Playbook (this repo)](guides/claude-skill-engineering-playbook.md) - Distilled patterns, anti-patterns, templates, and troubleshooting from the Anthropic guide.
 - [Claude Skills Quickstart Checklist (this repo)](guides/claude-skills-quickstart-checklist.md) - Build-test-ship checklist for repeatable skill quality.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Apache-2.0 video framework with agent skills and a CLI that let Claude Code, Codex and Cursor write HTML compositions and render them to MP4.
 - [NVIDIA Agent Skills](https://github.com/NVIDIA/skills) - NVIDIA-maintained catalog of skills for CUDA-X libraries, blueprints, and platform tools.
 - [SkillsBench](https://github.com/benchflow-ai/skillsbench) - Benchmark for measuring how agents use skill packages across verifiable tasks.
 - [Suede Creator Skills](https://github.com/JasonColapietro/suede-creator-skills) - MIT-licensed collection of 71 Claude Code and Codex skills for orchestration, worker fleets, code review, AI evaluation, product, design, and growth workflows.
@@ -373,6 +380,7 @@ Hands-on resources for designing, testing, and shipping high-quality agent skill
 
 Agent memory architectures, knowledge graphs, and second-brain integrations.
 
+- [Brain4Agent](https://github.com/SparkofSpike/Brain4Agent) - Local agent memory in one SQLite file, retrieved with BM25 over character bigrams so CJK works without a segmentation model. The retrieval path makes no model calls, and search reports which query terms the corpus never contained instead of returning a confidence score.
 - [Cognee](https://github.com/topoteretes/cognee) - Memory management layer for LLM apps using knowledge graphs.
 - [FalkorDB](https://github.com/FalkorDB/FalkorDB) - Ultra-fast graph database for AI agent knowledge.
 - [Graphiti](https://github.com/getzep/graphiti) - Real-time knowledge graph framework for AI agents.
@@ -447,8 +455,9 @@ Payment protocols and infrastructure for autonomous agent transactions.
 - [Google A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402) - Cryptocurrency payments for the Agent-to-Agent protocol via x402.
 - [lobster.cash](https://www.lobster.cash) - Agent payment solution on Solana with Visa Intelligent Commerce integration by Crossmint.
 - [openai-agents-nano-x402](https://github.com/dhyabi2/openai-agents-nano-x402) - Python adapter that lets OpenAI Agents pay x402 metered APIs in Nano (XNO), with pre-sign spend limits.
+- [PACT](https://github.com/Balanov/pact) - Verifiable trail format for agent-initiated payments: quote, consent, commit, receipt, chained by digests so the trail can be verified offline.
 - [Request Network](https://request.network) - Crypto-native invoicing and payment request rails for agent billing workflows.
-- [Solana Pay](https://solanapay.com) - Open payments standard for Solana-based checkout and transfer flows.
+- [Solana Pay](https://github.com/solana-foundation/solana-pay) - Open payments standard for Solana-based checkout and transfer flows.
 - [Superfluid](https://superfluid.org) - Streaming payment primitives for machine-to-machine and agent subscriptions.
 - [x402 Foundation](https://www.x402.org) - Open protocol foundation governing the x402 payment standard.
 - [x402 Protocol](https://github.com/coinbase/x402) - Open HTTP payment protocol using the 402 status code for agent-to-service payments.
@@ -474,6 +483,7 @@ AI agents for decentralized finance operations and strategy.
 
 Quantitative finance frameworks and AI-driven trading systems.
 
+- [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, for trading and research agents.
 - [BitQuant](https://github.com/OpenGradient/BitQuant) - Multi-agent quantitative analysis framework.
 - [DriftPy](https://github.com/drift-labs/driftpy) - Python SDK for building Solana-based perp and risk management agents.
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial LLM framework.
@@ -492,6 +502,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 
 Debugging, tracing, evaluation, and testing tools for AI agents.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent actually did, from recorded OpenTelemetry traces, with no LLM judge.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Monitoring, cost tracking, and benchmarking for agent workflows.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
@@ -505,6 +516,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [Opik](https://github.com/comet-ml/opik) - Open-source platform for LLM and agent tracing, evaluation, and monitoring.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability platform from Arize.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway with observability, caching, and fallback routing.
+- [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs a coding agent's declared checks itself and gates its finish.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for traces, logs, and metrics.
 - [TruLens](https://github.com/truera/trulens) - Open-source framework for evaluating and tracking LLM and agent experiments.
 - [Weave](https://github.com/wandb/weave) - Toolkit for tracking and evaluating LLM applications from W&B.
@@ -561,3 +573,4 @@ Solana: `2k1oq9U99mwy4gm8P2hXPJoZusoXQCpFs35EEf5Ve73y`
 Built and maintained by [Nyk](https://nyk.dev). Follow [@nykdotdev](https://x.com/nykdotdev). For agent infrastructure, trading systems, and Solana product work, visit [Builderz](https://builderz.dev).
 
 Released under [CC0 1.0 Universal](LICENSE).
+
