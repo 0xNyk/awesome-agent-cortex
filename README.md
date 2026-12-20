@@ -220,6 +220,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams with a hosted Streamable HTTP MCP server (`https://api.traxy.ai/api/v1/mcp`, OAuth) to find B2B leads, run ICP prospecting MCP workflows, and automate LinkedIn and email outbound.
 
 ## Prompt Engineering
 
