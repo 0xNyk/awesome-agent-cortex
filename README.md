@@ -503,6 +503,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent actually did, from recorded OpenTelemetry traces, with no LLM judge.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Monitoring, cost tracking, and benchmarking for agent workflows.
+- [Agnost AI](https://agnost.ai) - Hosted evals platform that judges production agent conversations and OpenTelemetry traces against plain-English checks, turns failures into eval datasets, and runs evals as a CI check on pull requests.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
