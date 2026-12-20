@@ -466,6 +466,7 @@ Payment protocols and infrastructure for autonomous agent transactions.
 AI agents for decentralized finance operations and strategy.
 
 - [Autonolas](https://github.com/valory-xyz/open-autonomy) - Framework for building autonomous agent services on-chain.
+- [Bitpont](https://www.bitpont.com) - Hosted MCP for exploring Earn markets and finding swap and bridge quote tools.
 - [DeFi Llama API](https://defillama.com/docs/api) - Open API for DeFi protocol data used by trading agents.
 - [Drift Protocol v2](https://github.com/drift-labs/protocol-v2) - On-chain perpetuals protocol infrastructure for autonomous trading agents.
 - [ElizaOS DeFi Plugins](https://github.com/elizaOS/eliza/tree/main/packages) - DeFi protocol integrations for ElizaOS agents.
