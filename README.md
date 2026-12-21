@@ -264,6 +264,7 @@ Harnesses, benchmarks, and evaluation frameworks for measuring agent quality and
 - [Stagehand](https://github.com/browserbase/stagehand) - Browser automation framework for agentic web workflows and reproducible runs.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Canonical benchmark for coding agents on real GitHub issue tasks.
 - [Tau-Bench](https://github.com/sierra-research/tau-bench) - Realistic interactive benchmark for measuring agent reliability.
+- [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Documents six AI agent configurations interacting with a decoy and provides a script to check aggregate results across 180 trials.
 - [WebArena](https://github.com/web-arena-x/webarena) - Real-world web task benchmark environment for browser agents.
 - [WorkArena](https://github.com/ServiceNow/WorkArena) - Enterprise task benchmark for browser-based agent workflows.
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) - Security and robustness benchmark suite for tool-using agents.
