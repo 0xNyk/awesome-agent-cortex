@@ -92,6 +92,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [Rig](https://github.com/0xPlaygrounds/rig) - Rust framework for building LLM-powered applications.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - SDK for integrating LLMs into apps with plugin architecture.
 - [Smolagents](https://github.com/huggingface/smolagents) - Lightweight agent framework from Hugging Face.
+- [Superagent](https://github.com/pungme/superagent-desktop) - Desktop app for macOS (Windows in beta) that runs Claude Code, Codex, and Antigravity sessions in parallel, each in its own Git worktree, with a coordinating chat and a built-in browser.
 - [Swarm](https://github.com/openai/swarm) - Educational framework for multi-agent handoffs and routines.
 
 ## Coding Agents
