@@ -235,6 +235,7 @@ Focus here on *what to ask and how to phrase it* at the prompt layer.
 - [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering) - Official guide to designing reliable prompts and instruction patterns.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Testing and evaluation framework for LLM prompts.
 - [System Prompts](https://github.com/mustvlad/ChatGPT-System-Prompts) - Collection of system prompts for various AI models.
+- [Unsaid](https://github.com/pzzaworks/unsaid) - Rust CLI that gives one prompt to several coding agents and lists the decisions the prompt left open.
 
 ## Agent Harnessing and Evaluation
 
