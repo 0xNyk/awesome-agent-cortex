@@ -172,6 +172,7 @@ Terminal-based agent interfaces and developer tools.
 - [llm](https://github.com/simonw/llm) - CLI tool for interacting with LLMs from the terminal.
 - [sgpt](https://github.com/tbckr/sgpt) - Command-line productivity tool powered by LLMs.
 - [tmux](https://github.com/tmux/tmux) - Terminal multiplexer for running agents in persistent sessions.
+- [Trodden](https://github.com/pzzaworks/trodden) - Rust CLI that finds files coding agents looked for in vain in their session logs and writes signs to the real ones.
 - [Warp](https://www.warp.dev) - Modern terminal with built-in AI assistance.
 - [Zellij](https://github.com/zellij-org/zellij) - Terminal workspace with plugin system for agent integration.
 
