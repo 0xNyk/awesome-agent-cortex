@@ -527,6 +527,7 @@ Curated papers on AI agents, multi-agent systems, and agent infrastructure.
 - [A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432) - Comprehensive survey of LLM-based agent architectures.
 - [ArXiv Deep Research Map (this repo)](guides/arxiv-deep-research-map.md) - Category-by-category reading map spanning frameworks, coding, MCP/tool use, memory, security, multimodal, and quant/on-chain adjacent domains.
 - [Awesome AI Agent Papers](https://github.com/VoltAgent/awesome-ai-agent-papers) - Continuously updated collection of agent research papers.
+- [BlenderArena](https://arxiv.org/abs/2612.19785) - Tests 3D agents on 202 Blender tasks by inspecting the project files they hand back.
 - [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) - Foundational paper on reasoning in language models.
 - [Generative Agents](https://arxiv.org/abs/2304.03442) - Simulating human behavior with LLM-driven agents in a sandbox.
 - [MemGPT](https://arxiv.org/abs/2310.08560) - OS-inspired memory management for LLM context windows.
