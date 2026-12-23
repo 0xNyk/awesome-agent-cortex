@@ -220,6 +220,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
+- [Taskade MCP](https://github.com/taskade/mcp) - Official MCP server for Taskade workspaces, hosted with OAuth sign-in or local over stdio, with tools for projects, tasks, AI agents, automations and the source files of Taskade Genesis apps.
 
 ## Prompt Engineering
 
