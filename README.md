@@ -347,6 +347,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable safety and policy guardrails to LLM systems.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [Verifeed SkillGuard](https://github.com/formtracklabs/verifeed-apify-integrations) - Static pre-install security scanner for AI agent skills, Claude skills and MCP server repositories.
 
 ## Agent Configs and Dotfiles
 
