@@ -391,6 +391,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [LWC](https://github.com/JanYork/llm-wiki-cli) - Source-grounded project memory for coding agents with SQLite full-text retrieval, optional document and code graphs, lifecycle hooks, and a bounded read-only MCP interface.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI assistants and agents.
 - [Memgraph](https://github.com/memgraph/memgraph) - In-memory graph database for real-time agent queries.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Shared cloud memory for coding Agents such as Claude Code, Codex and Cursor, recalled through a pure-cloud stdio MCP server; client thin layer, CLI and Agent integrations are Apache-2.0, hosted cloud memory service is closed source.
 - [Neo4j](https://github.com/neo4j/neo4j) - Graph database platform widely used for agent knowledge stores.
 - [Obsidian](https://obsidian.md) - Knowledge base and note-taking app usable as agent memory backend.
 - [obsidian-graph-query](https://github.com/azuma520/obsidian-graph-query) - Query and traverse Obsidian vault graphs programmatically.
