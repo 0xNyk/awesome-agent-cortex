@@ -347,6 +347,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable safety and policy guardrails to LLM systems.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana: simulates unsigned transactions on live state, runs a sell-back honeypot test, and checks EIP-712 signatures before signing, via remote MCP, A2A and HTTP.
 
 ## Agent Configs and Dotfiles
 
