@@ -93,9 +93,9 @@ Fixes:
 
 ## 9) Canonical references
 
-- Hermes docs root: https://github.com/NousResearch/hermes-agent/tree/main/website/docs
-- Tips: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/guides/tips.md
-- Context files: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/context-files.md
-- Delegation: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/delegation.md
-- Code execution: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/code-execution.md
-- Memory: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/memory.md
+- Hermes docs root: https://hermesagent.com/docs
+- Tips: https://hermesagent.com/docs/guides/tips
+- Context files: https://hermesagent.com/docs/user-guide/features/context-files
+- Delegation: https://hermesagent.com/docs/user-guide/features/delegation
+- Code execution: https://hermesagent.com/docs/user-guide/features/code-execution
+- Memory: https://hermesagent.com/docs/user-guide/features/memory

@@ -65,6 +65,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 
 - [AG2](https://github.com/ag2ai/ag2) - Open-source AgentOS for building multi-agent systems (evolved from AutoGen).
 - [Agno](https://github.com/agno-agi/agno) - Framework for building and running agentic software at scale.
+- [Agon](https://github.com/AutoResearch-Factory/Agon) - Autonomous research orchestrator that runs generate-critique loops with reusable roles across 10+ disciplines.
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework from Microsoft Research.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Official Python SDK for building agents on the Claude Code runtime.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Role-based multi-agent orchestration framework.
@@ -118,6 +119,7 @@ AI agents that write, review, and debug code.
 - [claude-code-tips](https://github.com/ykdojo/claude-code-tips) - Community-sourced tips and tricks.
 - [CLAUDE.md Guide](https://docs.anthropic.com/en/docs/claude-code/memory) - Official documentation on memory files.
 - [Everything Claude Code](https://github.com/affaan-m/ECC) - Community collection of Claude Code skills, hooks, agents, and configuration patterns.
+- [NotFair](https://github.com/nowork-studio/notfair-plugin) - Open-source MIT Claude Code plugin with SEO and Google Ads skills that connects Google Search Console, PageSpeed Insights, and the Google Ads API to apply fixes such as meta tag rewrites, JSON-LD schema, keyword bid adjustments, and CMS content updates.
 
 ### Codex Resources
 
@@ -145,6 +147,7 @@ Agents with voice, vision, and multimodal capabilities.
 
 Hermes Agent runtime, deployment rails, and operator resources.
 
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Self-hosted control plane that runs Hermes and OpenClaw agents on your own Kubernetes cluster, with per-agent model keys, cost attribution, and an audit log of every conversation and tool call.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Open-source autonomous AI agent with CLI, gateway, memory, subagents, and broad tool integrations.
 - [Hermes Agent + hermes-fly Best Practices (this repo)](guides/hermes-agent-hermes-fly-playbook.md) - Practical setup, operations, security, and optimization playbook.
 - [Hermes Agent Optimization Playbook (this repo)](guides/hermes-agent-optimization-playbook.md) - Deep operator guide for context, delegation, memory, and execution tuning.
@@ -154,7 +157,6 @@ Hermes Agent runtime, deployment rails, and operator resources.
 - [Hermes Stack Maturity Ladder (this repo)](guides/hermes-stack-maturity-ladder.md) - L1-L3 readiness model with upgrade paths and operational checklist.
 - [Hermes Stack Quickstart Recipes (this repo)](guides/hermes-stack-quickstart-recipes.md) - Copy/paste recipes for local dev, hosted production, secure mode, and CI operations.
 - [hermes-fly](https://github.com/alexfazio/hermes-fly) - Fly.io deployment and operations CLI for Hermes Agent with deploy, logs, doctor, and teardown workflows.
-- [Agent Barn](https://github.com/aai-labs/agent-barn) - Self-hosted control plane that runs Hermes and OpenClaw agents on your own Kubernetes cluster, with per-agent model keys, cost attribution, and an audit log of every conversation and tool call.
 
 ## CLI and TUI Tools
 
@@ -170,6 +172,7 @@ Terminal-based agent interfaces and developer tools.
 - [hermes-fly](https://github.com/alexfazio/hermes-fly) - CLI wizard to deploy and operate Hermes Agent on Fly.io.
 - [lazygit](https://github.com/jesseduffield/lazygit) - Terminal UI for git commonly paired with coding agents.
 - [llm](https://github.com/simonw/llm) - CLI tool for interacting with LLMs from the terminal.
+- [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent session below the harness and replays it offline with the network off; has an adapter for Hermes Agent.
 - [sgpt](https://github.com/tbckr/sgpt) - Command-line productivity tool powered by LLMs.
 - [tmux](https://github.com/tmux/tmux) - Terminal multiplexer for running agents in persistent sessions.
 - [Warp](https://www.warp.dev) - Modern terminal with built-in AI assistance.
@@ -206,6 +209,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients quickly.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official MCP server for GitHub workflows and repository actions.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing skills, tools, and context for AI agents, with review workflows, role-based access, and a remote MCP server.
+- [last30days](https://github.com/mvanhorn/last30days-skill) - Local MCP server and agent skill that researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and the web from the last 30 days and ranks results by engagement.
 - [MCP Agent](https://github.com/lastmile-ai/mcp-agent) - Framework patterns for building agents on top of MCP.
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - Cross-language curriculum and practical examples for learning MCP.
 - [MCP Go SDK](https://github.com/mark3labs/mcp-go) - Go implementation of the Model Context Protocol.
@@ -398,6 +402,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [Pinecone](https://www.pinecone.io) - Vector database for semantic memory and retrieval.
 - [Qdrant](https://github.com/qdrant/qdrant) - High-performance vector search engine for agent memory.
 - [ReMe](https://github.com/agentscope-ai/ReMe) - Local-first agent memory layer with editable Markdown storage and hybrid retrieval.
+- [Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) - Rust-native local-first memory lifecycle framework for AI agents with SQLite/FTS recall, audit, consolidation, and forgetting.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for semantic search and workflows.
 - [Weaviate](https://github.com/weaviate/weaviate) - Vector database with built-in modules for AI workloads.
 - [Zep](https://github.com/getzep/zep) - Memory infrastructure and retrieval stack for AI assistants and agents.
@@ -421,7 +426,7 @@ Tools and SDKs for building AI agents on Solana.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Toolkit for connecting AI agents to Solana protocols.
 - [Solana Kit](https://github.com/anza-xyz/kit) - Modern Solana client SDK stack for building high-quality applications and agents.
 - [Solana Web3.js](https://github.com/solana-foundation/solana-web3.js) - JavaScript SDK for interacting with the Solana blockchain.
-- [Switchboard Solana SDK](https://github.com/switchboard-xyz/solana-sdk) - Verifiable oracle and data-feed SDK for agent decision systems.
+- [Switchboard Solana SDK](https://switchboard.xyz) - Verifiable oracle and data-feed SDK for agent decision systems.
 - [Yellowstone gRPC](https://github.com/rpcpool/yellowstone-grpc) - High-throughput real-time Solana data streams for low-latency agents and indexers.
 
 ## Agent Identity and Wallets
@@ -490,6 +495,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Open-source algorithmic trading bot in Python.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source market making and arbitrage bot.
 - [Lean](https://github.com/QuantConnect/Lean) - Algorithmic trading engine by QuantConnect.
+- [ManifoldBT](https://github.com/manifoldbt/manifoldbt) - Rust-powered Python backtesting with vectorized signals, realistic fills, parameter sweeps, walk-forward, and Monte Carlo.
 - [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) - High-performance algorithmic trading platform in Rust and Python.
 - [Phoenix v1](https://github.com/Ellipsis-Labs/phoenix-v1) - On-chain central limit order book protocol for low-latency execution agents.
 - [Qlib](https://github.com/microsoft/qlib) - AI-oriented quantitative investment platform from Microsoft.
@@ -530,6 +536,8 @@ Curated papers on AI agents, multi-agent systems, and agent infrastructure.
 - [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) - Foundational paper on reasoning in language models.
 - [Generative Agents](https://arxiv.org/abs/2304.03442) - Simulating human behavior with LLM-driven agents in a sandbox.
 - [MemGPT](https://arxiv.org/abs/2310.08560) - OS-inspired memory management for LLM context windows.
+- [OpenSkill](https://arxiv.org/abs/2606.06741) - Open-world self-evolution method where agents derive skills and verification signals without target-task supervision.
+- [PerspectiveGap (paper)](https://arxiv.org/abs/2606.08878) - Multi-agent orchestration prompting benchmark; 33 commercial models average 17.2% pass rate on assigning context fragments to correct sub-agent roles across 110 scenarios.
 - [ReAct](https://arxiv.org/abs/2210.03629) - Synergizing reasoning and acting in language models.
 - [Reflexion](https://arxiv.org/abs/2303.11366) - Language agents with verbal reinforcement learning.
 - [The Landscape of Emerging AI Agent Architectures](https://arxiv.org/abs/2404.11584) - Survey of multi-agent design patterns.
