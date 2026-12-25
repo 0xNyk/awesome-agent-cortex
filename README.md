@@ -454,6 +454,7 @@ Payment protocols and infrastructure for autonomous agent transactions.
 - [Coinbase Agentic Wallets](https://www.coinbase.com/developer-platform/discover/launches/agentic-wallets) - Wallet infrastructure for AI agents with programmable spending limits.
 - [Google A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402) - Cryptocurrency payments for the Agent-to-Agent protocol via x402.
 - [lobster.cash](https://www.lobster.cash) - Agent payment solution on Solana with Visa Intelligent Commerce integration by Crossmint.
+- [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python 3.12 MCP server and HTTP 402 SDK for AI agent spend limits, recipient allowlists, crash-safe SQLite WAL reservations, and kill switches.
 - [PACT](https://github.com/Balanov/pact) - Verifiable trail format for agent-initiated payments: quote, consent, commit, receipt, chained by digests so the trail can be verified offline.
 - [Request Network](https://request.network) - Crypto-native invoicing and payment request rails for agent billing workflows.
 - [Solana Pay](https://github.com/solana-foundation/solana-pay) - Open payments standard for Solana-based checkout and transfer flows.
