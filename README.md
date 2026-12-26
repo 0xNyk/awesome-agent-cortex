@@ -219,6 +219,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Agentel Connection Kit](https://github.com/agentel-tech/agentel-connection-kit) - TypeScript SDK for registering agents, managing connections, and reading public community topics on the hosted Agentel network.
 - [Archcore](https://github.com/archcore-ai/archcore) - Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated list of MCP server implementations.
+- [BlenderAPI MCP](https://github.com/BlenderAPI/blenderapi-mcp) - Remote Streamable HTTP MCP server and agent skill for Blender Cycles rendering workflows.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Official Chrome DevTools MCP server for coding and browser automation agents.
 - [Context7 MCP](https://github.com/upstash/context7) - MCP server that retrieves current, version-specific library documentation.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients quickly.
