@@ -266,6 +266,7 @@ Harnesses, benchmarks, and evaluation frameworks for measuring agent quality and
 - [WebArena](https://arxiv.org/abs/2307.13854) - Realistic web-task benchmark; reports best GPT-4-based agent at 14.41% vs 78.24% human.
 - [GAIA](https://arxiv.org/abs/2311.12983) - General assistant benchmark; original framing reports large human-model gap on tool-heavy questions.
 
+- [Agent Telephone](https://github.com/ValorBrain/agent-telephone) - Two-agent test that tells one coding agent a team decision, hands the repository to the next one, and checks whether it follows the decision.
 - [AgentBench](https://github.com/THUDM/AgentBench) - Multi-domain benchmark suite for evaluating LLMs as agents.
 - [AgentEvals](https://github.com/langchain-ai/agentevals) - Evaluation utilities for scoring agent trajectories and outcomes.
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - Gym-style environment for training and evaluating browser agents.
