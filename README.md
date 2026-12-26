@@ -71,6 +71,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [ElizaOS](https://github.com/elizaOS/eliza) - Multi-agent simulation framework for autonomous characters.
 - [fractal](https://github.com/plasma-ai/fractal) - Runs supported coding-agent CLIs as a recursive hierarchy with per-node Git worktrees, configurable limits, persistent run state, and a live terminal UI.
 - [Google ADK](https://github.com/google/adk-python) - Agent Development Kit for building agents with Gemini.
+- [harness9](https://github.com/ZhangShenao/harness9) - Embeddable Go SDK for a tool-calling agent loop, with streaming events, context cancellation, and concurrent tool execution.
 - [Haystack](https://github.com/deepset-ai/haystack) - LLM orchestration framework for building search and RAG pipelines.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Tool-using autonomous agent platform with memory, skills, delegation, and MCP support.
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory, a web UI, and chat channels.
@@ -133,6 +134,7 @@ Agents with voice, vision, and multimodal capabilities.
 
 - [Chert](https://chert.dev/facetime) - Connects native FaceTime calls to voice or video agents running in a developer-controlled LiveKit room.
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-python) - Text-to-speech and voice cloning API for agent voice interfaces.
+- [Gradbot](https://github.com/gradium-ai/gradbot) - Rust and Python framework for prototyping voice agents with Gradium speech and OpenAI-compatible language models.
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building real-time multimodal AI agents.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Framework for building voice and multimodal conversational agents.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) - Open-source framework for conversational voice AI agents.
@@ -167,8 +169,10 @@ Terminal-based agent interfaces and developer tools.
 - [Glow](https://github.com/charmbracelet/glow) - Terminal Markdown renderer useful for agent output.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - CLI and gateway agent runtime with tools, memory, delegation, and automation support.
 - [hermes-fly](https://github.com/alexfazio/hermes-fly) - CLI wizard to deploy and operate Hermes Agent on Fly.io.
+- [Jev Social](https://github.com/socai-io/jev-social) - Read-only social-research CLI that uses Jev to select bounded operations while the local socai CLI captures source-linked Instagram, TikTok, and LinkedIn evidence in the user's signed-in browser.
 - [lazygit](https://github.com/jesseduffield/lazygit) - Terminal UI for git commonly paired with coding agents.
 - [llm](https://github.com/simonw/llm) - CLI tool for interacting with LLMs from the terminal.
+- [Muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents, with agent notifications on desktop and Android, voice replies, and screenshot paste over SSH.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent session below the harness and replays it offline with the network off; has an adapter for Hermes Agent.
 - [sgpt](https://github.com/tbckr/sgpt) - Command-line productivity tool powered by LLMs.
 - [tmux](https://github.com/tmux/tmux) - Terminal multiplexer for running agents in persistent sessions.
@@ -199,6 +203,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Event-based protocol for connecting agent backends to interactive user interfaces.
 - [Agent Client Protocol](https://github.com/zed-industries/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Linux Foundation protocol for communication between independent agent applications.
+- [Archcore](https://github.com/archcore-ai/archcore) - Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated list of MCP server implementations.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Official Chrome DevTools MCP server for coding and browser automation agents.
 - [Context7 MCP](https://github.com/upstash/context7) - MCP server that retrieves current, version-specific library documentation.
@@ -336,6 +341,7 @@ Obsidian-specific architecture patterns and APIs for using vaults as agent memor
 Safety, red-teaming, and robustness tools for hardening agent behavior.
 
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic, fully local static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
+- [AgentLeak](https://github.com/yagobski/agentleak) - Privacy testing toolkit that audits agent tool calls, shared memory, inter-agent messages and logs for leaked personal data and secrets, with deterministic scoring and a CI gate.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanning and red-teaming toolkit for security testing.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validation and safety guardrails framework for LLM outputs.
@@ -344,6 +350,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [llm-attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation and resources for adversarial jailbreak attack evaluation.
 - [MCP Security Best Practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) - Official security guidance for MCP authorization flows, threats, and mitigations.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable safety and policy guardrails to LLM systems.
+- [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with primary sources, an attack-chain diagram, and a flag separating confirmed harm from research demos.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
 
@@ -391,6 +398,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [LWC](https://github.com/JanYork/llm-wiki-cli) - Source-grounded project memory for coding agents with SQLite full-text retrieval, optional document and code graphs, lifecycle hooks, and a bounded read-only MCP interface.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI assistants and agents.
 - [Memgraph](https://github.com/memgraph/memgraph) - In-memory graph database for real-time agent queries.
+- [memhole](https://github.com/nanafy/memhole) - Local SQLite hybrid search (BM25 + embeddings) over raw coding-agent transcripts across Claude Code, Codex, Antigravity, opencode, and pi via CLI and MCP.
 - [Neo4j](https://github.com/neo4j/neo4j) - Graph database platform widely used for agent knowledge stores.
 - [Obsidian](https://obsidian.md) - Knowledge base and note-taking app usable as agent memory backend.
 - [obsidian-graph-query](https://github.com/azuma520/obsidian-graph-query) - Query and traverse Obsidian vault graphs programmatically.
