@@ -66,6 +66,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [AG2](https://github.com/ag2ai/ag2) - Open-source AgentOS for building multi-agent systems (evolved from AutoGen).
 - [Agno](https://github.com/agno-agi/agno) - Framework for building and running agentic software at scale.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) - Autonomous research orchestrator that runs generate-critique loops with reusable roles across 10+ disciplines.
+- [AIWG](https://github.com/jmagly/aiwg) - Deploys reusable agent workflows and project context across coding platforms with inspectable files and human approval gates.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Official Python SDK for building agents on the Claude Code runtime.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Role-based multi-agent orchestration framework.
 - [ElizaOS](https://github.com/elizaOS/eliza) - Multi-agent simulation framework for autonomous characters.
@@ -75,6 +76,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [Haystack](https://github.com/deepset-ai/haystack) - LLM orchestration framework for building search and RAG pipelines.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Tool-using autonomous agent platform with memory, skills, delegation, and MCP support.
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory, a web UI, and chat channels.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) - CLI-first autonomous agent that plans and executes tasks from the terminal, with MCP support, a built-in skills system, and a plugin framework.
 - [Julep](https://github.com/julep-ai/julep) - Stateful agent platform with built-in persistence and task workflows.
 - [kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of AI bots in one Rust binary with SQLite, with @mention handoffs, scheduled and webhook routines, and approval before risky steps.
 - [LangChain](https://github.com/langchain-ai/langchain) - Composable framework for building LLM-powered applications.
@@ -88,11 +90,15 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [OpenAI Agents SDK for TypeScript](https://github.com/openai/openai-agents-js) - Official TypeScript SDK for agent workflows and voice agents.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Self-hosted personal AI agent with multi-platform messaging and skill registry.
 - [OpenProgram](https://github.com/Fzkuji/OpenProgram) - Self-programming agent runtime with reviewable workflows, DAG context, tools, memory, and multi-agent execution.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop runtime where a Commander coordinates specialist agents through one chat.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls.
 - [PydanticAI](https://github.com/pydantic/pydantic-ai) - Type-safe agent framework built around Pydantic.
 - [Rig](https://github.com/0xPlaygrounds/rig) - Rust framework for building LLM-powered applications.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - SDK for integrating LLMs into apps with plugin architecture.
 - [Smolagents](https://github.com/huggingface/smolagents) - Lightweight agent framework from Hugging Face.
+- [Superagent](https://github.com/pungme/superagent-desktop) - Desktop app for macOS (Windows in beta) that runs Claude Code, Codex, and Antigravity sessions in parallel, each in its own Git worktree, with a coordinating chat and a built-in browser.
 - [Swarm](https://github.com/openai/swarm) - Educational framework for multi-agent handoffs and routines.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where agents work from shared data tables, files and knowledge, run durable Temporal workflows, and propose changes that people approve.
 
 ## Coding Agents
 
@@ -105,9 +111,11 @@ AI agents that write, review, and debug code.
 - [Continue](https://github.com/continuedev/continue) - Open-source AI code assistant for VS Code and JetBrains.
 - [Cursor](https://cursor.com) - AI-first code editor built on VS Code.
 - [Devin](https://devin.ai) - Autonomous software engineering agent by Cognition.
+- [Frink](https://github.com/benord-labs/frink) - Desktop-first application for running parallel agents and multi-step custom workflows triggered by schedules, webhooks, or events from tools like Linear and Sentry, across already-configured providers.
 - [Goose](https://github.com/aaif-goose/goose) - Open-source developer agent governed by the Agentic AI Foundation.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Platform for AI software development agents (formerly OpenDevin).
 - [SWE-Agent](https://github.com/SWE-agent/SWE-agent) - Agent for resolving software engineering tasks from GitHub issues.
+- [Volt](https://github.com/LeulAria/volt) - Open-source agentic code editor on the VS Code core that drives Claude Code and Codex over ACP and local models via Ollama.
 - [Windsurf](https://codeium.com/windsurf) - AI-native IDE by Codeium with agentic flows.
 
 ### Claude Code Resources
@@ -177,6 +185,7 @@ Terminal-based agent interfaces and developer tools.
 - [sgpt](https://github.com/tbckr/sgpt) - Command-line productivity tool powered by LLMs.
 - [tmux](https://github.com/tmux/tmux) - Terminal multiplexer for running agents in persistent sessions.
 - [Warp](https://www.warp.dev) - Modern terminal with built-in AI assistance.
+- [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries in a dedicated branch/worktree.
 - [Zellij](https://github.com/zellij-org/zellij) - Terminal workspace with plugin system for agent integration.
 
 ## Agent Runtime Infrastructure
@@ -191,6 +200,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 - [Kata Containers](https://github.com/kata-containers/kata-containers) - Lightweight VM-based container runtime for stronger workload isolation.
 - [Modal](https://modal.com) - Serverless compute platform often used for running agent workloads and tools.
 - [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA tooling for running OpenClaw inside an OpenShell sandbox with managed inference.
+- [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode, and other coding agents for several people from a browser, with approvals and a signed audit record.
 - [RunPod Python SDK](https://github.com/runpod/runpod-python) - Python SDK for RunPod serverless and worker-based AI workloads.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime and MCP bridge with persistent sessions, approvals, credentials, audit/replay, and selectable execution backends.
 
@@ -211,6 +221,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official MCP server for GitHub workflows and repository actions.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing skills, tools, and context for AI agents, with review workflows, role-based access, and a remote MCP server.
 - [last30days](https://github.com/mvanhorn/last30days-skill) - Local MCP server and agent skill that researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and the web from the last 30 days and ranks results by engagement.
+- [Lobu](https://github.com/lobu-ai/lobu) - Open-source context layer and ontology that gives ChatGPT, Claude, Codex, and custom agents shared permission-aware memory, live tools, and durable Automations.
 - [MCP Agent](https://github.com/lastmile-ai/mcp-agent) - Framework patterns for building agents on top of MCP.
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - Cross-language curriculum and practical examples for learning MCP.
 - [MCP Go SDK](https://github.com/mark3labs/mcp-go) - Go implementation of the Model Context Protocol.
@@ -225,6 +236,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
+- [Taskade MCP](https://github.com/taskade/mcp) - Official MCP server for Taskade workspaces, hosted with OAuth sign-in or local over stdio, with tools for projects, tasks, AI agents, automations and the source files of Taskade Genesis apps.
 
 ## Prompt Engineering
 
@@ -341,10 +353,12 @@ Obsidian-specific architecture patterns and APIs for using vaults as agent memor
 Safety, red-teaming, and robustness tools for hardening agent behavior.
 
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic, fully local static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
+- [agent-airlock](https://github.com/sattyamjjain/agent-airlock) - In-process contract layer for agent tool calls that validates arguments with Pydantic strict mode and strips undeclared ones before the tool runs.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Privacy testing toolkit that audits agent tool calls, shared memory, inter-agent messages and logs for leaked personal data and secrets, with deterministic scoring and a CI gate.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanning and red-teaming toolkit for security testing.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validation and safety guardrails framework for LLM outputs.
+- [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Applies local policy checks and approvals to supported AI coding-agent tool actions.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) - Guardrails framework for secure and robust agent development.
 - [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Open robustness benchmark for measuring jailbreak resistance in language models and agents.
 - [llm-attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation and resources for adversarial jailbreak attack evaluation.
@@ -358,6 +372,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 
 Configuration files and workflow examples for AI coding tools.
 
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT Claude Code plugin for technical SEO audits, structured data and evidence-based AI search visibility checks.
 - [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - Curated list of Cursor rule files.
 - [Claude Code Memory Files](https://docs.anthropic.com/en/docs/claude-code/memory) - Guide to CLAUDE.md and project memory.
 - [Claude Code Starter Configs](claude/) - Ready-to-use CLAUDE.md, rules, hooks, and skills for Claude Code projects.
@@ -395,10 +410,13 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [KYB](https://github.com/alex09x/kyb) - Self-hosted memory for coding agents with Git history for project decisions, incidents and tasks.
 - [LangMem](https://github.com/langchain-ai/langmem) - Memory management toolkit for building long-horizon agent systems.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Simple and fast RAG framework using graph structures.
+- [Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory for AI agents, with namespace-scoped access, MCP and HTTP APIs, and code-linked lessons that flag changes to indexed code.
 - [LWC](https://github.com/JanYork/llm-wiki-cli) - Source-grounded project memory for coding agents with SQLite full-text retrieval, optional document and code graphs, lifecycle hooks, and a bounded read-only MCP interface.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer for AI assistants and agents.
 - [Memgraph](https://github.com/memgraph/memgraph) - In-memory graph database for real-time agent queries.
 - [memhole](https://github.com/nanafy/memhole) - Local SQLite hybrid search (BM25 + embeddings) over raw coding-agent transcripts across Claude Code, Codex, Antigravity, opencode, and pi via CLI and MCP.
+- [Mirabase](https://github.com/mirabase/mirabase) - Context system for AI agents with versioned files, searchable knowledge, and memories linked to their source version and sentence, compiled into one cited context pack per task.
+- [Mnemosyne OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) - Desktop memory app for Windows, macOS and Linux where watched folders feed separate vaults on the user's machine, searched by vector ranking fused with a local BM25 channel and exposed to agents through an MIT MCP server, with the user choosing which vaults a model may read.
 - [Neo4j](https://github.com/neo4j/neo4j) - Graph database platform widely used for agent knowledge stores.
 - [Obsidian](https://obsidian.md) - Knowledge base and note-taking app usable as agent memory backend.
 - [obsidian-graph-query](https://github.com/azuma520/obsidian-graph-query) - Query and traverse Obsidian vault graphs programmatically.
@@ -482,6 +500,7 @@ AI agents for decentralized finance operations and strategy.
 - [Griffain](https://griffain.com) - AI agent platform for Solana DeFi operations.
 - [Kamino KLend SDK](https://github.com/Kamino-Finance/klend-sdk) - Lending protocol SDK for credit and yield allocation agents.
 - [Lulo](https://lulo.fi) - Yield optimization protocol with agent-friendly APIs.
+- [MetaMask Agent Wallet](https://github.com/MetaMask/agent-skills) - Self-custodial agent wallet CLI and skills for swaps, bridges, perps, prediction markets, yield, and x402 payments across EVM chains, with threat scanning and MEV protection.
 - [Orca Whirlpools SDK](https://github.com/orca-so/whirlpools) - Solana concentrated liquidity SDK for agent strategies.
 - [Raydium SDK](https://github.com/raydium-io/raydium-sdk-V2) - Solana AMM SDK for agent-driven liquidity provision.
 - [Virtuals Protocol](https://www.virtuals.io) - Agent tokenization and autonomous commerce protocol tracking agentic GDP.
@@ -514,6 +533,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent actually did, from recorded OpenTelemetry traces, with no LLM judge.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Monitoring, cost tracking, and benchmarking for agent workflows.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
+- [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway with provider routing, automatic failover, load balancing, observability, and MCP support.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability and monitoring platform.
@@ -527,6 +547,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway with observability, caching, and fallback routing.
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs a coding agent's declared checks itself and gates its finish.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry-native observability platform for traces, logs, and metrics.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform for tracing agent runs, checking production traces with LLM-judge detectors, and running offline evals.
 - [TruLens](https://github.com/truera/trulens) - Open-source framework for evaluating and tracking LLM and agent experiments.
 - [Weave](https://github.com/wandb/weave) - Toolkit for tracking and evaluating LLM applications from W&B.
 
@@ -537,8 +558,10 @@ Curated papers on AI agents, multi-agent systems, and agent infrastructure.
 - [A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432) - Comprehensive survey of LLM-based agent architectures.
 - [ArXiv Deep Research Map (this repo)](guides/arxiv-deep-research-map.md) - Category-by-category reading map spanning frameworks, coding, MCP/tool use, memory, security, multimodal, and quant/on-chain adjacent domains.
 - [Awesome AI Agent Papers](https://github.com/VoltAgent/awesome-ai-agent-papers) - Continuously updated collection of agent research papers.
+- [BlenderArena](https://arxiv.org/abs/2612.19785) - Tests 3D agents on 202 Blender tasks by inspecting the project files they hand back.
 - [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) - Foundational paper on reasoning in language models.
 - [Generative Agents](https://arxiv.org/abs/2304.03442) - Simulating human behavior with LLM-driven agents in a sandbox.
+- [Harness Engineering for Language Agents](https://doi.org/10.20944/preprints202603.1756.v2) - Decomposes the agent harness into control, agency, and runtime, and proposes a HarnessCard disclosure for attributing agent results to the harness rather than the model.
 - [MemGPT](https://arxiv.org/abs/2310.08560) - OS-inspired memory management for LLM context windows.
 - [OpenSkill](https://arxiv.org/abs/2606.06741) - Open-world self-evolution method where agents derive skills and verification signals without target-task supervision.
 - [PerspectiveGap (paper)](https://arxiv.org/abs/2606.08878) - Multi-agent orchestration prompting benchmark; 33 commercial models average 17.2% pass rate on assigning context fragments to correct sub-agent roles across 110 scenarios.
