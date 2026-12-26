@@ -88,6 +88,7 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Framework for building, orchestrating, and deploying agents with Python and .NET support.
 - [OpenAI Agents SDK for Python](https://github.com/openai/openai-agents-python) - Official Python SDK for agent workflows, tools, handoffs, and guardrails.
 - [OpenAI Agents SDK for TypeScript](https://github.com/openai/openai-agents-js) - Official TypeScript SDK for agent workflows and voice agents.
+- [OpenAmer](https://github.com/openamer/openamer) - Local-first Windows agent runtime that drives the real desktop (filesystem, terminal, GUI, browser over CDP), with in-process cognition tools, a 10-subsystem heartbeat, and peer-to-peer A2A work routing between instances.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Self-hosted personal AI agent with multi-platform messaging and skill registry.
 - [OpenProgram](https://github.com/Fzkuji/OpenProgram) - Self-programming agent runtime with reviewable workflows, DAG context, tools, memory, and multi-agent execution.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop runtime where a Commander coordinates specialist agents through one chat.
@@ -114,6 +115,7 @@ AI agents that write, review, and debug code.
 - [Frink](https://github.com/benord-labs/frink) - Desktop-first application for running parallel agents and multi-step custom workflows triggered by schedules, webhooks, or events from tools like Linear and Sentry, across already-configured providers.
 - [Goose](https://github.com/aaif-goose/goose) - Open-source developer agent governed by the Agentic AI Foundation.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Platform for AI software development agents (formerly OpenDevin).
+- [Orbi](https://github.com/orbi-build/orbi) - AGPL-3.0 self-hosted loop that turns `ai-ready` GitHub issues into reviewed, merged PRs and tagged releases.
 - [SWE-Agent](https://github.com/SWE-agent/SWE-agent) - Agent for resolving software engineering tasks from GitHub issues.
 - [Volt](https://github.com/LeulAria/volt) - Open-source agentic code editor on the VS Code core that drives Claude Code and Codex over ACP and local models via Ollama.
 - [Windsurf](https://codeium.com/windsurf) - AI-native IDE by Codeium with agentic flows.
@@ -198,6 +200,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVM technology for isolated agent execution.
 - [gVisor](https://github.com/google/gvisor) - Application kernel for containers that adds a strong isolation boundary.
 - [Kata Containers](https://github.com/kata-containers/kata-containers) - Lightweight VM-based container runtime for stronger workload isolation.
+- [MELRA](https://github.com/XAGI-Lab/melra) - Local alpha runtime for policy-gated MCP tool execution, scoped approvals, verification, and recovery of interrupted actions.
 - [Modal](https://modal.com) - Serverless compute platform often used for running agent workloads and tools.
 - [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA tooling for running OpenClaw inside an OpenShell sandbox with managed inference.
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode, and other coding agents for several people from a browser, with approvals and a signed audit record.
@@ -266,6 +269,7 @@ Harnesses, benchmarks, and evaluation frameworks for measuring agent quality and
 - [WebArena](https://arxiv.org/abs/2307.13854) - Realistic web-task benchmark; reports best GPT-4-based agent at 14.41% vs 78.24% human.
 - [GAIA](https://arxiv.org/abs/2311.12983) - General assistant benchmark; original framing reports large human-model gap on tool-heavy questions.
 
+- [AION](https://github.com/ztxtech/aion) - Time-series research harness with Magpie hooks and Orca workers for experiment checks, forecast audits, and independent review.
 - [AgentBench](https://github.com/THUDM/AgentBench) - Multi-domain benchmark suite for evaluating LLMs as agents.
 - [AgentEvals](https://github.com/langchain-ai/agentevals) - Evaluation utilities for scoring agent trajectories and outcomes.
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - Gym-style environment for training and evaluating browser agents.
@@ -355,6 +359,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic, fully local static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
 - [agent-airlock](https://github.com/sattyamjjain/agent-airlock) - In-process contract layer for agent tool calls that validates arguments with Pydantic strict mode and strips undeclared ones before the tool runs.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Privacy testing toolkit that audits agent tool calls, shared memory, inter-agent messages and logs for leaked personal data and secrets, with deterministic scoring and a CI gate.
+- [Chock](https://github.com/open-coder-ai/chock) - Compiles repository-committed policies into coding-agent hooks, git hooks and a CI check that refuse a listed action before it runs.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanning and red-teaming toolkit for security testing.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validation and safety guardrails framework for LLM outputs.
@@ -417,6 +422,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [memhole](https://github.com/nanafy/memhole) - Local SQLite hybrid search (BM25 + embeddings) over raw coding-agent transcripts across Claude Code, Codex, Antigravity, opencode, and pi via CLI and MCP.
 - [Mirabase](https://github.com/mirabase/mirabase) - Context system for AI agents with versioned files, searchable knowledge, and memories linked to their source version and sentence, compiled into one cited context pack per task.
 - [Mnemosyne OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) - Desktop memory app for Windows, macOS and Linux where watched folders feed separate vaults on the user's machine, searched by vector ranking fused with a local BM25 channel and exposed to agents through an MIT MCP server, with the user choosing which vaults a model may read.
+- [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) - Hosted memory server for AI agents over MCP; tell it a recalled memory helped or misled, and it re-ranks what comes back next.
 - [Neo4j](https://github.com/neo4j/neo4j) - Graph database platform widely used for agent knowledge stores.
 - [Obsidian](https://obsidian.md) - Knowledge base and note-taking app usable as agent memory backend.
 - [obsidian-graph-query](https://github.com/azuma520/obsidian-graph-query) - Query and traverse Obsidian vault graphs programmatically.
@@ -536,6 +542,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway with provider routing, automatic failover, load balancing, observability, and MCP support.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
+- [EvalShift](https://github.com/evalshift/evalshift-cli) - Replays recorded agent runs on two models and reports tool-call and output regressions before a model switch.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability and monitoring platform.
 - [LangFuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform for tracing and evaluation.
 - [LangSmith](https://smith.langchain.com) - Platform for debugging, testing, and monitoring LLM applications.
