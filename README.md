@@ -66,7 +66,6 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [AG2](https://github.com/ag2ai/ag2) - Open-source AgentOS for building multi-agent systems (evolved from AutoGen).
 - [Agno](https://github.com/agno-agi/agno) - Framework for building and running agentic software at scale.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) - Autonomous research orchestrator that runs generate-critique loops with reusable roles across 10+ disciplines.
-- [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework from Microsoft Research.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Official Python SDK for building agents on the Claude Code runtime.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Role-based multi-agent orchestration framework.
 - [ElizaOS](https://github.com/elizaOS/eliza) - Multi-agent simulation framework for autonomous characters.
@@ -82,7 +81,6 @@ Multi-agent orchestration, single-agent SDKs, and runtime frameworks.
 - [Letta](https://github.com/letta-ai/letta) - Stateful agents with long-term memory (formerly MemGPT).
 - [LightAgent](https://github.com/wanxingai/LightAgent) - Lightweight Python framework for tool-using agents, workflows, MCP/SSE integration, memory, and multi-agent collaboration.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Data framework for document agents, retrieval, and workflow orchestration.
-- [Magentic-One](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-magentic-one) - Multi-agent team for complex web and file tasks.
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for building AI applications and agents.
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Framework for building, orchestrating, and deploying agents with Python and .NET support.
 - [OpenAI Agents SDK for Python](https://github.com/openai/openai-agents-python) - Official Python SDK for agent workflows, tools, handoffs, and guardrails.
@@ -140,7 +138,6 @@ Agents with voice, vision, and multimodal capabilities.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) - Open-source framework for conversational voice AI agents.
 - [Ultravox](https://github.com/fixie-ai/ultravox) - Fast multimodal LLM for real-time voice AI.
 - [Vapi](https://vapi.ai) - Platform for building and deploying voice AI agents.
-- [Vocode Core](https://github.com/vocodedev/vocode-core) - Modular open-source framework for building voice-based LLM agents.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech recognition model from OpenAI.
 
 ## Hermes Stack
@@ -183,7 +180,6 @@ Terminal-based agent interfaces and developer tools.
 Execution sandboxes and runtime platforms for safely running agent actions and generated code.
 
 - [CUA](https://github.com/trycua/cua) - Open-source infrastructure for computer-use agents with sandboxes, SDKs, and benchmarks.
-- [Daytona](https://github.com/daytonaio/daytona) - Secure and elastic runtime infrastructure for AI-generated code execution.
 - [Duya](https://github.com/lava-chen/duya) - Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors and an open Harness SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source secure cloud sandbox environment for AI agents.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVM technology for isolated agent execution.
@@ -255,7 +251,6 @@ Harnesses, benchmarks, and evaluation frameworks for measuring agent quality and
 
 - [AgentBench](https://github.com/THUDM/AgentBench) - Multi-domain benchmark suite for evaluating LLMs as agents.
 - [AgentEvals](https://github.com/langchain-ai/agentevals) - Evaluation utilities for scoring agent trajectories and outcomes.
-- [AutoGen agbench](https://github.com/microsoft/autogen/blob/main/python/packages/agbench/README.md) - Benchmark runner for AutoGen agent workflows.
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - Gym-style environment for training and evaluating browser agents.
 - [browser-use](https://github.com/browser-use/browser-use) - Framework for browser task automation and agent web interaction loops.
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Browser-agent benchmark with 283 tasks (V1 153 + V2 130) across 163 live websites, safe final-action interception, and replay, action, network, and message traces.
@@ -390,6 +385,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [Graphiti](https://github.com/getzep/graphiti) - Real-time knowledge graph framework for AI agents.
 - [GraphRAG](https://github.com/microsoft/graphrag) - Graph-based retrieval augmented generation from Microsoft.
 - [Khoj](https://github.com/khoj-ai/khoj) - Personal AI assistant with long-term memory and knowledge search.
+- [KYB](https://github.com/alex09x/kyb) - Self-hosted memory for coding agents with Git history for project decisions, incidents and tasks.
 - [LangMem](https://github.com/langchain-ai/langmem) - Memory management toolkit for building long-horizon agent systems.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Simple and fast RAG framework using graph structures.
 - [LWC](https://github.com/JanYork/llm-wiki-cli) - Source-grounded project memory for coding agents with SQLite full-text retrieval, optional document and code graphs, lifecycle hooks, and a bounded read-only MCP interface.
