@@ -373,6 +373,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with primary sources, an attack-chain diagram, and a flag separating confirmed harm from research demos.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [RemMap Skill Scan](https://github.com/remmapai/remmap-skill-scan) - Offline static security scanner for AI agent skills, instruction files, agent manifests, and MCP configs.
 
 ## Agent Configs and Dotfiles
 
