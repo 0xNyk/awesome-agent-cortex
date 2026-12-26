@@ -169,6 +169,7 @@ Hermes Agent runtime, deployment rails, and operator resources.
 
 Terminal-based agent interfaces and developer tools.
 
+- [agent-preflight](https://github.com/kestrelq6nb/agent-preflight) - Fail-loud preflight CLI that checks UTF-8, syntax, JSON/YAML/TOML, import graph, and local Markdown/HTML links before coding-agent file tasks.
 - [aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI with chat, shell assistant, RAG, and agent features.
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) - Agentic CLI that operates directly in the terminal.
 - [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) - AST-based semantic code search CLI for coding agents, with tree-sitter chunking, incremental re-indexing, local or cloud embeddings, and a skill and MCP server for Claude Code, Codex, and Cursor.
