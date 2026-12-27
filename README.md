@@ -373,6 +373,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with primary sources, an attack-chain diagram, and a flag separating confirmed harm from research demos.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Open-source security audit CLI and MCP server for AI agent and MCP server configurations that flags risky permissions, prompt-injection exposure, and leaked secrets, emitting SARIF reports for CI gates.
 
 ## Agent Configs and Dotfiles
 
