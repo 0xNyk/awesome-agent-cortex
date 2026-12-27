@@ -425,6 +425,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [Mnemosyne OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) - Desktop memory app for Windows, macOS and Linux where watched folders feed separate vaults on the user's machine, searched by vector ranking fused with a local BM25 channel and exposed to agents through an MIT MCP server, with the user choosing which vaults a model may read.
 - [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) - Hosted memory server for AI agents over MCP; tell it a recalled memory helped or misled, and it re-ranks what comes back next.
 - [Neo4j](https://github.com/neo4j/neo4j) - Graph database platform widely used for agent knowledge stores.
+- [Nuttle](https://github.com/shiyue1250/nuttle) - Desktop app for macOS and Windows that keeps posts, comment threads, chats and transcripts the user has viewed in a local library, searchable by agents over a localhost MCP server with links back to the source.
 - [Obsidian](https://obsidian.md) - Knowledge base and note-taking app usable as agent memory backend.
 - [obsidian-graph-query](https://github.com/azuma520/obsidian-graph-query) - Query and traverse Obsidian vault graphs programmatically.
 - [ODIN](https://github.com/memgraph/odin) - Knowledge graph construction tool built on Memgraph.
