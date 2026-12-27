@@ -147,6 +147,7 @@ Agents with voice, vision, and multimodal capabilities.
 - [Gradbot](https://github.com/gradium-ai/gradbot) - Rust and Python framework for prototyping voice agents with Gradium speech and OpenAI-compatible language models.
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building real-time multimodal AI agents.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Framework for building voice and multimodal conversational agents.
+- [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Native Rust voice-controlled desktop assistant for KDE Plasma on Wayland with local Vulkan Whisper speech-to-text, AT-SPI/KWin actions, and a stdio MCP server.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) - Open-source framework for conversational voice AI agents.
 - [Ultravox](https://github.com/fixie-ai/ultravox) - Fast multimodal LLM for real-time voice AI.
 - [Vapi](https://vapi.ai) - Platform for building and deploying voice AI agents.
