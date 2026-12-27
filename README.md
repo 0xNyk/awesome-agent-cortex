@@ -195,6 +195,7 @@ Terminal-based agent interfaces and developer tools.
 Execution sandboxes and runtime platforms for safely running agent actions and generated code.
 
 - [CUA](https://github.com/trycua/cua) - Open-source infrastructure for computer-use agents with sandboxes, SDKs, and benchmarks.
+- [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Hosted Linux microVMs for running code, tests, and agents on x86-64 or ARM64, with Docker support, file snapshots, and TypeScript SDK in beta.
 - [Duya](https://github.com/lava-chen/duya) - Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors and an open Harness SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source secure cloud sandbox environment for AI agents.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVM technology for isolated agent execution.
@@ -238,6 +239,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [MCP Specification Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) - Canonical specification and documentation repository.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
+- [REA](https://github.com/morluto/rea) - Local CLI and MCP tools for agent-assisted analysis of shipped binaries and JavaScript/Electron apps with source-linked evidence; deep native analysis requires separately installed Hopper, Ghidra, or IDA.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
 - [Taskade MCP](https://github.com/taskade/mcp) - Official MCP server for Taskade workspaces, hosted with OAuth sign-in or local over stdio, with tools for projects, tasks, AI agents, automations and the source files of Taskade Genesis apps.
@@ -394,6 +396,7 @@ Configuration files and workflow examples for AI coding tools.
 Hands-on resources for designing, testing, and shipping high-quality agent skills.
 
 - [Agent Skills Specification](https://github.com/agentskills/agentskills) - Open format and reference documentation for portable agent skill packages.
+- [Alook SKILL.md Generator](https://alook.ai/tools/skill-md-generator) - Free, no-login browser utility for authoring and validating portable `SKILL.md` frontmatter and instructions for Claude Code, Codex, Cursor, and OpenCode.
 - [Anthropic: The Complete Guide to Building Skills for Claude (PDF)](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf) - Canonical end-to-end guide covering structure, triggering, testing, and distribution.
 - [anthropics/skills](https://github.com/anthropics/skills) - Official production-ready skill examples and reference implementations.
 - [Claude Skill Engineering Playbook (this repo)](guides/claude-skill-engineering-playbook.md) - Distilled patterns, anti-patterns, templates, and troubleshooting from the Anthropic guide.
