@@ -375,6 +375,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with primary sources, an attack-chain diagram, and a flag separating confirmed harm from research demos.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, pre-commit hook, and GitHub Action that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push.
 
 ## Agent Configs and Dotfiles
 
@@ -514,6 +515,7 @@ AI agents for decentralized finance operations and strategy.
 - [MetaMask Agent Wallet](https://github.com/MetaMask/agent-skills) - Self-custodial agent wallet CLI and skills for swaps, bridges, perps, prediction markets, yield, and x402 payments across EVM chains, with threat scanning and MEV protection.
 - [Orca Whirlpools SDK](https://github.com/orca-so/whirlpools) - Solana concentrated liquidity SDK for agent strategies.
 - [Raydium SDK](https://github.com/raydium-io/raydium-sdk-V2) - Solana AMM SDK for agent-driven liquidity provision.
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Onchain agent kit for wallets, token swaps, and x402 payments with owner-set spending limits.
 - [Virtuals Protocol](https://www.virtuals.io) - Agent tokenization and autonomous commerce protocol tracking agentic GDP.
 - [Yearn Vaults](https://github.com/yearn/yearn-vaults-v3) - Automated yield vaults usable as agent strategy backends.
 
