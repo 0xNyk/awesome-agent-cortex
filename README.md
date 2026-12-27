@@ -199,7 +199,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 - [Duya](https://github.com/lava-chen/duya) - Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors and an open Harness SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source secure cloud sandbox environment for AI agents.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVM technology for isolated agent execution.
-- [gVisor](https://github.com/google/gvisor) - Application kernel for containers that adds a strong isolation boundary.
+- [gVisor](https://github.com/gvisor/gvisor) - Application kernel for containers that adds a strong isolation boundary.
 - [Kata Containers](https://github.com/kata-containers/kata-containers) - Lightweight VM-based container runtime for stronger workload isolation.
 - [MELRA](https://github.com/XAGI-Lab/melra) - Local alpha runtime for policy-gated MCP tool execution, scoped approvals, verification, and recovery of interrupted actions.
 - [Modal](https://modal.com) - Serverless compute platform often used for running agent workloads and tools.
@@ -215,7 +215,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 Open protocols, SDKs, servers, clients, and registries for connecting agents to tools, other agents, interfaces, and editors.
 
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Event-based protocol for connecting agent backends to interactive user interfaces.
-- [Agent Client Protocol](https://github.com/zed-industries/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
+- [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Linux Foundation protocol for communication between independent agent applications.
 - [Agentel Connection Kit](https://github.com/agentel-tech/agentel-connection-kit) - TypeScript SDK for registering agents, managing connections, and reading public community topics on the hosted Agentel network.
 - [Archcore](https://github.com/archcore-ai/archcore) - Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
@@ -444,7 +444,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 
 Tools and SDKs for building AI agents on Solana.
 
-- [Anchor](https://github.com/solana-foundation/anchor) - Core Solana framework for building and integrating smart contracts and clients.
+- [Anchor](https://github.com/otter-sec/anchor) - Core Solana framework for building and integrating smart contracts and clients.
 - [Awesome Solana AI](https://github.com/solana-foundation/awesome-solana-ai) - Solana Foundation's curated list of AI-Solana projects.
 - [GOAT SDK](https://github.com/goat-sdk/goat) - Open-source toolkit connecting AI agents to 200+ on-chain tools across Solana and EVM chains.
 - [Helius SDK](https://github.com/helius-labs/helius-sdk) - TypeScript SDK for Solana RPC, webhooks, and DAS API.
@@ -494,7 +494,7 @@ Payment protocols and infrastructure for autonomous agent transactions.
 - [lobster.cash](https://www.lobster.cash) - Agent payment solution on Solana with Visa Intelligent Commerce integration by Crossmint.
 - [PACT](https://github.com/Balanov/pact) - Verifiable trail format for agent-initiated payments: quote, consent, commit, receipt, chained by digests so the trail can be verified offline.
 - [Request Network](https://request.network) - Crypto-native invoicing and payment request rails for agent billing workflows.
-- [Solana Pay](https://github.com/solana-foundation/solana-pay) - Open payments standard for Solana-based checkout and transfer flows.
+- [Solana Pay](https://github.com/solana-foundation/pay) - Open payments standard for Solana-based checkout and transfer flows.
 - [Superfluid](https://superfluid.org) - Streaming payment primitives for machine-to-machine and agent subscriptions.
 - [x402 Foundation](https://www.x402.org) - Open protocol foundation governing the x402 payment standard.
 - [x402 Protocol](https://github.com/coinbase/x402) - Open HTTP payment protocol using the 402 status code for agent-to-service payments.
@@ -505,7 +505,6 @@ AI agents for decentralized finance operations and strategy.
 
 - [Autonolas](https://github.com/valory-xyz/open-autonomy) - Framework for building autonomous agent services on-chain.
 - [DeFi Llama API](https://defillama.com/docs/api) - Open API for DeFi protocol data used by trading agents.
-- [Drift Protocol v2](https://github.com/drift-labs/protocol-v2) - On-chain perpetuals protocol infrastructure for autonomous trading agents.
 - [ElizaOS DeFi Plugins](https://github.com/elizaOS/eliza/tree/main/packages) - DeFi protocol integrations for ElizaOS agents.
 - [Gauntlet](https://www.gauntlet.xyz) - Risk management and simulation platform for DeFi agents.
 - [Griffain](https://griffain.com) - AI agent platform for Solana DeFi operations.
@@ -523,7 +522,6 @@ Quantitative finance frameworks and AI-driven trading systems.
 
 - [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, for trading and research agents.
 - [BitQuant](https://github.com/OpenGradient/BitQuant) - Multi-agent quantitative analysis framework.
-- [DriftPy](https://github.com/drift-labs/driftpy) - Python SDK for building Solana-based perp and risk management agents.
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial LLM framework.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Deep reinforcement learning library for quantitative finance.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Open-source algorithmic trading bot in Python.
