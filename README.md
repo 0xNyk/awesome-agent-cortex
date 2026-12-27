@@ -225,6 +225,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients quickly.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official MCP server for GitHub workflows and repository actions.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing skills, tools, and context for AI agents, with review workflows, role-based access, and a remote MCP server.
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free public remote Streamable HTTP MCP server (`https://iptorch.com/mcp/open`, no API key required) for US (1976+) and EP (1978+) mechanical patent prior-art search, full-text inspection, and patent family lookup.
 - [last30days](https://github.com/mvanhorn/last30days-skill) - Local MCP server and agent skill that researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and the web from the last 30 days and ranks results by engagement.
 - [Lobu](https://github.com/lobu-ai/lobu) - Open-source context layer and ontology that gives ChatGPT, Claude, Codex, and custom agents shared permission-aware memory, live tools, and durable Automations.
 - [MCP Agent](https://github.com/lastmile-ai/mcp-agent) - Framework patterns for building agents on top of MCP.
