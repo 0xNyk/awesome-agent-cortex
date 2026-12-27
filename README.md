@@ -207,6 +207,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode, and other coding agents for several people from a browser, with approvals and a signed audit record.
 - [RunPod Python SDK](https://github.com/runpod/runpod-python) - Python SDK for RunPod serverless and worker-based AI workloads.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime and MCP bridge with persistent sessions, approvals, credentials, audit/replay, and selectable execution backends.
+- [ZAL](https://github.com/ZerologCH/zal) - Early-stage statically typed agent language and VM (BSL 1.1 source-available, converts to Apache 2.0 after 4 years) with compile-time capabilities, nested budgets, sealed secrets, and an append-only JSONL journal store.
 
 <a id="mcp-ecosystem"></a>
 
