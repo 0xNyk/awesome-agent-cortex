@@ -147,6 +147,7 @@ Agents with voice, vision, and multimodal capabilities.
 - [Gradbot](https://github.com/gradium-ai/gradbot) - Rust and Python framework for prototyping voice agents with Gradium speech and OpenAI-compatible language models.
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building real-time multimodal AI agents.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Framework for building voice and multimodal conversational agents.
+- [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Native Rust voice-controlled desktop assistant for KDE Plasma on Wayland with local Vulkan Whisper speech-to-text, AT-SPI/KWin actions, and a stdio MCP server.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) - Open-source framework for conversational voice AI agents.
 - [Ultravox](https://github.com/fixie-ai/ultravox) - Fast multimodal LLM for real-time voice AI.
 - [Vapi](https://vapi.ai) - Platform for building and deploying voice AI agents.
@@ -207,6 +208,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode, and other coding agents for several people from a browser, with approvals and a signed audit record.
 - [RunPod Python SDK](https://github.com/runpod/runpod-python) - Python SDK for RunPod serverless and worker-based AI workloads.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime and MCP bridge with persistent sessions, approvals, credentials, audit/replay, and selectable execution backends.
+- [ZAL](https://github.com/ZerologCH/zal) - Early-stage statically typed agent language and VM (BSL 1.1 source-available, converts to Apache 2.0 after 4 years) with compile-time capabilities, nested budgets, sealed secrets, and an append-only JSONL journal store.
 
 <a id="mcp-ecosystem"></a>
 
@@ -214,6 +216,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 
 Open protocols, SDKs, servers, clients, and registries for connecting agents to tools, other agents, interfaces, and editors.
 
+- [acr-scanner](https://github.com/aithos-ecommerce/acr-scanner) - Open-source CLI, GitHub Action and hosted MCP server that check whether an online store exposes agent commerce protocols (UCP, MCP, A2A, ACP), llms.txt, AI crawler rules and product structured data, and score it on a public, versioned grid.
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Event-based protocol for connecting agent backends to interactive user interfaces.
 - [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Linux Foundation protocol for communication between independent agent applications.
