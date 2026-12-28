@@ -214,6 +214,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 
 Open protocols, SDKs, servers, clients, and registries for connecting agents to tools, other agents, interfaces, and editors.
 
+- [acr-scanner](https://github.com/aithos-ecommerce/acr-scanner) - Open-source CLI, GitHub Action and hosted MCP server that check whether an online store exposes agent commerce protocols (UCP, MCP, A2A, ACP), llms.txt, AI crawler rules and product structured data, and score it on a public, versioned grid.
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Event-based protocol for connecting agent backends to interactive user interfaces.
 - [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Linux Foundation protocol for communication between independent agent applications.
