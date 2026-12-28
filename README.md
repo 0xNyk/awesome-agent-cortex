@@ -362,6 +362,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic, fully local static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
 - [agent-airlock](https://github.com/sattyamjjain/agent-airlock) - In-process contract layer for agent tool calls that validates arguments with Pydantic strict mode and strips undeclared ones before the tool runs.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Privacy testing toolkit that audits agent tool calls, shared memory, inter-agent messages and logs for leaked personal data and secrets, with deterministic scoring and a CI gate.
+- [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) - Zero-dependency MIT Node.js v24 AI agent observability harness and deterministic benchmark reproducing 5 production failure modes (prompt-injection tool hijacking, runaway retry loops, context overflow, malformed tool JSON, and orphaned spans) with Sentry `gen_ai.*` / OpenTelemetry OTLP traces and 5 drop-in runtime guards.
 - [Chock](https://github.com/open-coder-ai/chock) - Compiles repository-committed policies into coding-agent hooks, git hooks and a CI check that refuse a listed action before it runs.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanning and red-teaming toolkit for security testing.
@@ -546,6 +547,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway with provider routing, automatic failover, load balancing, observability, and MCP support.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
+- [Buyer Gate](https://github.com/aymanaseriai-cell/buyer-gate) - Checks local deliverable artifacts against a separately pinned policy and emits a JSON result.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) - Replays recorded agent runs on two models and reports tool-call and output regressions before a model switch.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability and monitoring platform.
