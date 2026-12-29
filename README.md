@@ -380,6 +380,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, pre-commit hook, and GitHub Action that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push.
+- [ward](https://github.com/whereisdw/ward) - Read-only Rust CLI that audits local Claude Code and Codex CLI session logs for masked secret access, destructive commands, and outbound network calls without modifying files or making network requests.
 
 ## Agent Configs and Dotfiles
 
