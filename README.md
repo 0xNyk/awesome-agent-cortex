@@ -147,6 +147,7 @@ Agents with voice, vision, and multimodal capabilities.
 - [Gradbot](https://github.com/gradium-ai/gradbot) - Rust and Python framework for prototyping voice agents with Gradium speech and OpenAI-compatible language models.
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building real-time multimodal AI agents.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Framework for building voice and multimodal conversational agents.
+- [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Native Rust voice-controlled desktop assistant for KDE Plasma on Wayland with local Vulkan Whisper speech-to-text, AT-SPI/KWin actions, and a stdio MCP server.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) - Open-source framework for conversational voice AI agents.
 - [Ultravox](https://github.com/fixie-ai/ultravox) - Fast multimodal LLM for real-time voice AI.
 - [Vapi](https://vapi.ai) - Platform for building and deploying voice AI agents.
@@ -195,10 +196,11 @@ Terminal-based agent interfaces and developer tools.
 Execution sandboxes and runtime platforms for safely running agent actions and generated code.
 
 - [CUA](https://github.com/trycua/cua) - Open-source infrastructure for computer-use agents with sandboxes, SDKs, and benchmarks.
+- [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Hosted Linux microVMs for running code, tests, and agents on x86-64 or ARM64, with Docker support, file snapshots, and TypeScript SDK in beta.
 - [Duya](https://github.com/lava-chen/duya) - Local-first agent runtime with a Rust microkernel for durable, capability-scoped actors and an open Harness SDK.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source secure cloud sandbox environment for AI agents.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Secure and fast microVM technology for isolated agent execution.
-- [gVisor](https://github.com/google/gvisor) - Application kernel for containers that adds a strong isolation boundary.
+- [gVisor](https://github.com/gvisor/gvisor) - Application kernel for containers that adds a strong isolation boundary.
 - [Kata Containers](https://github.com/kata-containers/kata-containers) - Lightweight VM-based container runtime for stronger workload isolation.
 - [MELRA](https://github.com/XAGI-Lab/melra) - Local alpha runtime for policy-gated MCP tool execution, scoped approvals, verification, and recovery of interrupted actions.
 - [Modal](https://modal.com) - Serverless compute platform often used for running agent workloads and tools.
@@ -206,6 +208,7 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode, and other coding agents for several people from a browser, with approvals and a signed audit record.
 - [RunPod Python SDK](https://github.com/runpod/runpod-python) - Python SDK for RunPod serverless and worker-based AI workloads.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime and MCP bridge with persistent sessions, approvals, credentials, audit/replay, and selectable execution backends.
+- [ZAL](https://github.com/ZerologCH/zal) - Early-stage statically typed agent language and VM (BSL 1.1 source-available, converts to Apache 2.0 after 4 years) with compile-time capabilities, nested budgets, sealed secrets, and an append-only JSONL journal store.
 
 <a id="mcp-ecosystem"></a>
 
@@ -213,8 +216,9 @@ Execution sandboxes and runtime platforms for safely running agent actions and g
 
 Open protocols, SDKs, servers, clients, and registries for connecting agents to tools, other agents, interfaces, and editors.
 
+- [acr-scanner](https://github.com/aithos-ecommerce/acr-scanner) - Open-source CLI, GitHub Action and hosted MCP server that check whether an online store exposes agent commerce protocols (UCP, MCP, A2A, ACP), llms.txt, AI crawler rules and product structured data, and score it on a public, versioned grid.
 - [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Event-based protocol for connecting agent backends to interactive user interfaces.
-- [Agent Client Protocol](https://github.com/zed-industries/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
+- [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - Open protocol between coding agents and editors or IDEs.
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - Linux Foundation protocol for communication between independent agent applications.
 - [Agentel Connection Kit](https://github.com/agentel-tech/agentel-connection-kit) - TypeScript SDK for registering agents, managing connections, and reading public community topics on the hosted Agentel network.
 - [Archcore](https://github.com/archcore-ai/archcore) - Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
@@ -238,6 +242,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [MCP Specification Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) - Canonical specification and documentation repository.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
+- [REA](https://github.com/morluto/rea) - Local CLI and MCP tools for agent-assisted analysis of shipped binaries and JavaScript/Electron apps with source-linked evidence; deep native analysis requires separately installed Hopper, Ghidra, or IDA.
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
 - [Taskade MCP](https://github.com/taskade/mcp) - Official MCP server for Taskade workspaces, hosted with OAuth sign-in or local over stdio, with tools for projects, tasks, AI agents, automations and the source files of Taskade Genesis apps.
@@ -360,6 +365,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic, fully local static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
 - [agent-airlock](https://github.com/sattyamjjain/agent-airlock) - In-process contract layer for agent tool calls that validates arguments with Pydantic strict mode and strips undeclared ones before the tool runs.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Privacy testing toolkit that audits agent tool calls, shared memory, inter-agent messages and logs for leaked personal data and secrets, with deterministic scoring and a CI gate.
+- [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) - Zero-dependency MIT Node.js v24 AI agent observability harness and deterministic benchmark reproducing 5 production failure modes (prompt-injection tool hijacking, runaway retry loops, context overflow, malformed tool JSON, and orphaned spans) with Sentry `gen_ai.*` / OpenTelemetry OTLP traces and 5 drop-in runtime guards.
 - [Chock](https://github.com/open-coder-ai/chock) - Compiles repository-committed policies into coding-agent hooks, git hooks and a CI check that refuse a listed action before it runs.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanning and red-teaming toolkit for security testing.
@@ -373,6 +379,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, each with primary sources, an attack-chain diagram, and a flag separating confirmed harm from research demos.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, pre-commit hook, and GitHub Action that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push.
 - [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Open-source security audit CLI and MCP server for AI agent and MCP server configurations that flags risky permissions, prompt-injection exposure, and leaked secrets, emitting SARIF reports for CI gates.
 
 ## Agent Configs and Dotfiles
@@ -395,6 +402,7 @@ Configuration files and workflow examples for AI coding tools.
 Hands-on resources for designing, testing, and shipping high-quality agent skills.
 
 - [Agent Skills Specification](https://github.com/agentskills/agentskills) - Open format and reference documentation for portable agent skill packages.
+- [Alook SKILL.md Generator](https://alook.ai/tools/skill-md-generator) - Free, no-login browser utility for authoring and validating portable `SKILL.md` frontmatter and instructions for Claude Code, Codex, Cursor, and OpenCode.
 - [Anthropic: The Complete Guide to Building Skills for Claude (PDF)](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf) - Canonical end-to-end guide covering structure, triggering, testing, and distribution.
 - [anthropics/skills](https://github.com/anthropics/skills) - Official production-ready skill examples and reference implementations.
 - [Claude Skill Engineering Playbook (this repo)](guides/claude-skill-engineering-playbook.md) - Distilled patterns, anti-patterns, templates, and troubleshooting from the Anthropic guide.
@@ -426,6 +434,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [Mnemosyne OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) - Desktop memory app for Windows, macOS and Linux where watched folders feed separate vaults on the user's machine, searched by vector ranking fused with a local BM25 channel and exposed to agents through an MIT MCP server, with the user choosing which vaults a model may read.
 - [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) - Hosted memory server for AI agents over MCP; tell it a recalled memory helped or misled, and it re-ranks what comes back next.
 - [Neo4j](https://github.com/neo4j/neo4j) - Graph database platform widely used for agent knowledge stores.
+- [Nuttle](https://github.com/shiyue1250/nuttle) - Desktop app for macOS and Windows that keeps posts, comment threads, chats and transcripts the user has viewed in a local library, searchable by agents over a localhost MCP server with links back to the source.
 - [Obsidian](https://obsidian.md) - Knowledge base and note-taking app usable as agent memory backend.
 - [obsidian-graph-query](https://github.com/azuma520/obsidian-graph-query) - Query and traverse Obsidian vault graphs programmatically.
 - [ODIN](https://github.com/memgraph/odin) - Knowledge graph construction tool built on Memgraph.
@@ -441,7 +450,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 
 Tools and SDKs for building AI agents on Solana.
 
-- [Anchor](https://github.com/solana-foundation/anchor) - Core Solana framework for building and integrating smart contracts and clients.
+- [Anchor](https://github.com/otter-sec/anchor) - Core Solana framework for building and integrating smart contracts and clients.
 - [Awesome Solana AI](https://github.com/solana-foundation/awesome-solana-ai) - Solana Foundation's curated list of AI-Solana projects.
 - [GOAT SDK](https://github.com/goat-sdk/goat) - Open-source toolkit connecting AI agents to 200+ on-chain tools across Solana and EVM chains.
 - [Helius SDK](https://github.com/helius-labs/helius-sdk) - TypeScript SDK for Solana RPC, webhooks, and DAS API.
@@ -491,7 +500,7 @@ Payment protocols and infrastructure for autonomous agent transactions.
 - [lobster.cash](https://www.lobster.cash) - Agent payment solution on Solana with Visa Intelligent Commerce integration by Crossmint.
 - [PACT](https://github.com/Balanov/pact) - Verifiable trail format for agent-initiated payments: quote, consent, commit, receipt, chained by digests so the trail can be verified offline.
 - [Request Network](https://request.network) - Crypto-native invoicing and payment request rails for agent billing workflows.
-- [Solana Pay](https://github.com/solana-foundation/solana-pay) - Open payments standard for Solana-based checkout and transfer flows.
+- [Solana Pay](https://github.com/solana-foundation/pay) - Open payments standard for Solana-based checkout and transfer flows.
 - [Superfluid](https://superfluid.org) - Streaming payment primitives for machine-to-machine and agent subscriptions.
 - [x402 Foundation](https://www.x402.org) - Open protocol foundation governing the x402 payment standard.
 - [x402 Protocol](https://github.com/coinbase/x402) - Open HTTP payment protocol using the 402 status code for agent-to-service payments.
@@ -502,7 +511,6 @@ AI agents for decentralized finance operations and strategy.
 
 - [Autonolas](https://github.com/valory-xyz/open-autonomy) - Framework for building autonomous agent services on-chain.
 - [DeFi Llama API](https://defillama.com/docs/api) - Open API for DeFi protocol data used by trading agents.
-- [Drift Protocol v2](https://github.com/drift-labs/protocol-v2) - On-chain perpetuals protocol infrastructure for autonomous trading agents.
 - [ElizaOS DeFi Plugins](https://github.com/elizaOS/eliza/tree/main/packages) - DeFi protocol integrations for ElizaOS agents.
 - [Gauntlet](https://www.gauntlet.xyz) - Risk management and simulation platform for DeFi agents.
 - [Griffain](https://griffain.com) - AI agent platform for Solana DeFi operations.
@@ -511,6 +519,7 @@ AI agents for decentralized finance operations and strategy.
 - [MetaMask Agent Wallet](https://github.com/MetaMask/agent-skills) - Self-custodial agent wallet CLI and skills for swaps, bridges, perps, prediction markets, yield, and x402 payments across EVM chains, with threat scanning and MEV protection.
 - [Orca Whirlpools SDK](https://github.com/orca-so/whirlpools) - Solana concentrated liquidity SDK for agent strategies.
 - [Raydium SDK](https://github.com/raydium-io/raydium-sdk-V2) - Solana AMM SDK for agent-driven liquidity provision.
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Onchain agent kit for wallets, token swaps, and x402 payments with owner-set spending limits.
 - [Virtuals Protocol](https://www.virtuals.io) - Agent tokenization and autonomous commerce protocol tracking agentic GDP.
 - [Yearn Vaults](https://github.com/yearn/yearn-vaults-v3) - Automated yield vaults usable as agent strategy backends.
 
@@ -520,7 +529,6 @@ Quantitative finance frameworks and AI-driven trading systems.
 
 - [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, for trading and research agents.
 - [BitQuant](https://github.com/OpenGradient/BitQuant) - Multi-agent quantitative analysis framework.
-- [DriftPy](https://github.com/drift-labs/driftpy) - Python SDK for building Solana-based perp and risk management agents.
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial LLM framework.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Deep reinforcement learning library for quantitative finance.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Open-source algorithmic trading bot in Python.
@@ -543,6 +551,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway with provider routing, automatic failover, load balancing, observability, and MCP support.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
+- [Buyer Gate](https://github.com/aymanaseriai-cell/buyer-gate) - Checks local deliverable artifacts against a separately pinned policy and emits a JSON result.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) - Replays recorded agent runs on two models and reports tool-call and output regressions before a model switch.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability and monitoring platform.
