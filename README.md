@@ -380,6 +380,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, pre-commit hook, and GitHub Action that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push.
+- [taintwall](https://github.com/avinashgaurav/taintwall) - TypeScript library that holds write and send tool calls routed through its policy for human approval once an agent has read outside text, and redacts secrets from tool results.
 
 ## Agent Configs and Dotfiles
 
