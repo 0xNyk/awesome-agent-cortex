@@ -240,6 +240,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk) - Official Rust SDK for building MCP servers.
 - [MCP Spec](https://modelcontextprotocol.io/specification) - Official Model Context Protocol specification.
 - [MCP Specification Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) - Canonical specification and documentation repository.
+- [MCP Stack](https://mcp-stack-directory.vercel.app) - Searchable directory of 63 MCP servers that shows each server's documented transports, authentication and setup commands.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server for browser automation via Playwright.
 - [REA](https://github.com/morluto/rea) - Local CLI and MCP tools for agent-assisted analysis of shipped binaries and JavaScript/Electron apps with source-linked evidence; deep native analysis requires separately installed Hopper, Ghidra, or IDA.
