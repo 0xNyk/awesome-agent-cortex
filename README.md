@@ -380,6 +380,7 @@ Safety, red-teaming, and robustness tools for hardening agent behavior.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Red-teaming and robustness testing toolkit for LLM systems.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for testing generative AI systems.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, pre-commit hook, and GitHub Action that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Open-source security audit CLI and MCP server for AI agent and MCP server configurations that flags risky permissions, prompt-injection exposure, and leaked secrets, emitting SARIF reports for CI gates.
 
 ## Agent Configs and Dotfiles
 
