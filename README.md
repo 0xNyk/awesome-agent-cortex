@@ -528,6 +528,7 @@ Quantitative finance frameworks and AI-driven trading systems.
 
 - [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, for trading and research agents.
 - [BitQuant](https://github.com/OpenGradient/BitQuant) - Multi-agent quantitative analysis framework.
+- [Equibles](https://equibles.com/mcp) - Remote MCP server for stock research, covering company filings, financial statements, earnings call transcripts, 13F holdings, insider trades and option chains.
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial LLM framework.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Deep reinforcement learning library for quantitative finance.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Open-source algorithmic trading bot in Python.
