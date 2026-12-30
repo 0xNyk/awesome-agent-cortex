@@ -246,6 +246,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [SandBase CLI](https://github.com/sandbaseai/cli) - Open-source CLI and local MCP server that configures 25 AI clients for access to 2,000+ models and APIs, with six tools for discovery, execution, run history, and account status.
 - [Smithery](https://smithery.ai) - Registry and hosting platform for MCP servers.
 - [Taskade MCP](https://github.com/taskade/mcp) - Official MCP server for Taskade workspaces, hosted with OAuth sign-in or local over stdio, with tools for projects, tasks, AI agents, automations and the source files of Taskade Genesis apps.
+- [Zipline MCP](https://zipline.fast/docs/mcp) - Remote MCP server for Zipline's hosted GitHub Actions runners, with OAuth sign-in through GitHub and tools to list runs, read job logs, rerun jobs or cancel runs, and look at costs and caches.
 
 ## Prompt Engineering
 
