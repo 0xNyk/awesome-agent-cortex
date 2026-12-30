@@ -547,6 +547,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent actually did, from recorded OpenTelemetry traces, with no LLM judge.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Monitoring, cost tracking, and benchmarking for agent workflows.
+- [AISIX](https://api7.ai/ai-gateway) - Exports OpenTelemetry spans for model requests and records gateway latency by endpoint and status in Prometheus.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry, recall, cost, skill, routing, and hook analytics for AI coding agents.
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source AI gateway with provider routing, automatic failover, load balancing, observability, and MCP support.
 - [Braintrust](https://www.braintrust.dev) - Evaluation and observability platform for AI products.
