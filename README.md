@@ -230,6 +230,7 @@ Open protocols, SDKs, servers, clients, and registries for connecting agents to 
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing skills, tools, and context for AI agents, with review workflows, role-based access, and a remote MCP server.
 - [last30days](https://github.com/mvanhorn/last30days-skill) - Local MCP server and agent skill that researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and the web from the last 30 days and ranks results by engagement.
 - [Lobu](https://github.com/lobu-ai/lobu) - Open-source context layer and ontology that gives ChatGPT, Claude, Codex, and custom agents shared permission-aware memory, live tools, and durable Automations.
+- [Lodge](https://github.com/lodge-data/lodge) - Self-hosted platform and MCP server that gives agents a company's data as typed business objects, with inherited permissions, reviewable branches, and approval queues for actions.
 - [MCP Agent](https://github.com/lastmile-ai/mcp-agent) - Framework patterns for building agents on top of MCP.
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - Cross-language curriculum and practical examples for learning MCP.
 - [MCP Go SDK](https://github.com/mark3labs/mcp-go) - Go implementation of the Model Context Protocol.
