@@ -554,6 +554,7 @@ Debugging, tracing, evaluation, and testing tools for AI agents.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source LLM evaluation framework.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) - Replays recorded agent runs on two models and reports tool-call and output regressions before a model switch.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability and monitoring platform.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway with request logs that record cost and timing.
 - [LangFuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform for tracing and evaluation.
 - [LangSmith](https://smith.langchain.com) - Platform for debugging, testing, and monitoring LLM applications.
 - [LiteLLM](https://github.com/BerriAI/litellm) - LLM gateway and proxy with logging, cost tracking, and routing controls.
