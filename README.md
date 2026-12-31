@@ -283,6 +283,7 @@ Harnesses, benchmarks, and evaluation frameworks for measuring agent quality and
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Browser-agent benchmark with 283 tasks (V1 153 + V2 130) across 163 live websites, safe final-action interception, and replay, action, network, and message traces.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Open-source framework for reproducible LLM and agent evaluations.
 - [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Open robustness benchmark for measuring jailbreak resistance in language models and agents.
+- [JEV Perspective & Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Open-source MIT-licensed MCP server and safety guardrail providing drop-in Perspective API migration, multimodal prompt-injection pre-filtering, UTS #39 anti-obfuscation stripping, and GDPR/PIPA PII redaction.
 - [MCPMark](https://github.com/eval-sys/mcpmark) - Stress-testing benchmark for evaluating model and agent capability on MCP tasks.
 - [MLE-bench](https://github.com/openai/mle-bench) - Benchmark harness for autonomous ML engineering tasks.
 - [OSWorld](https://github.com/xlang-ai/OSWorld) - Open-ended benchmark environment for desktop computer-use agents.
