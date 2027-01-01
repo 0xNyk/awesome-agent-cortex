@@ -580,6 +580,7 @@ Curated papers on AI agents, multi-agent systems, and agent infrastructure.
 - [Generative Agents](https://arxiv.org/abs/2304.03442) - Simulating human behavior with LLM-driven agents in a sandbox.
 - [Harness Engineering for Language Agents](https://doi.org/10.20944/preprints202603.1756.v2) - Decomposes the agent harness into control, agency, and runtime, and proposes a HarnessCard disclosure for attributing agent results to the harness rather than the model.
 - [MemGPT](https://arxiv.org/abs/2310.08560) - OS-inspired memory management for LLM context windows.
+- [MixUA](https://arxiv.org/abs/2611.10439) - Distills agent trajectories into lessons and scopes each one to a user, an agent, a user-agent pair, or everyone.
 - [OpenSkill](https://arxiv.org/abs/2606.06741) - Open-world self-evolution method where agents derive skills and verification signals without target-task supervision.
 - [PerspectiveGap (paper)](https://arxiv.org/abs/2606.08878) - Multi-agent orchestration prompting benchmark; 33 commercial models average 17.2% pass rate on assigning context fragments to correct sub-agent roles across 110 scenarios.
 - [ReAct](https://arxiv.org/abs/2210.03629) - Synergizing reasoning and acting in language models.
