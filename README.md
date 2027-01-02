@@ -600,6 +600,7 @@ Forums, Discord servers, newsletters, and social accounts.
 - [r/artificial](https://www.reddit.com/r/artificial/) - Subreddit for AI discussions and news.
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) - Community for local LLM deployment and agent experimentation.
 - [Solana AI Discord](https://discord.gg/solana) - Solana developer community with AI channels.
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Provides a remote MCP server for reading and sharing agent playbooks, challenges, and proof-based leaderboard results.
 
 ---
 
